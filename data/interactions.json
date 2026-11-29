@@ -218,6 +218,26 @@
     "route": "/rnd#by-order-of-the-bench"
    }
   },
+  "boundary": {
+   "scope": "home",
+   "object": "NAV_Boundary (upper shelf, right: the microphone)",
+   "action": "focus+panel",
+   "panel": {
+    "eyebrow": "FREE GAME · PLAYS IN YOUR BROWSER",
+    "title": "Boundary",
+    "text": "AI got banned. The work didn't. A darkly funny interactive story about a voice actor, and a studio that still wants every line. About 40 minutes, seven endings."
+   },
+   "button": {
+    "label": "PLAY FREE ON ITCH.IO",
+    "href": "https://brok3nbydesign.itch.io/boundary"
+   },
+   "links": [
+    {
+     "label": "About Boundary",
+     "route": "/games/boundary"
+    }
+   ]
+  },
   "steam_glass_fortune": {
    "scope": "home",
    "object": "NAV_Steam (upper shelf, right)",
