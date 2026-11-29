@@ -1804,6 +1804,17 @@
   "image": "media/studio/neighbor-preview.jpg",
   "alt": "The Neighbor Is Not the Enemy: a dark city skyline at night under the film's title."
  },
+ "boundary": {
+  "title": "Boundary",
+  "eyebrow": "Free game · Plays in your browser",
+  "text": "A darkly funny interactive story about a voice actor after AI is banned from creative work. About 40 minutes, seven endings.",
+  "cta": "Play free on itch.io ↗",
+  "more": "About Boundary →",
+  "url": "https://brok3nbydesign.itch.io/boundary",
+  "route": "/games/boundary",
+  "image": "media/projects/boundary/card.webp",
+  "alt": "Boundary: a bulletin from the Artists Association announcing The Human Creativity Act, which bans generative AI in all commercial creative work."
+ },
  "links": {
   "email": "brok3nbydesign@pm.me",
   "x": "https://x.com/brok3nbydesign",

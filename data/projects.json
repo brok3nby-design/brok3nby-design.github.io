@@ -1220,6 +1220,86 @@
     "lead": "Take the bench in Brackwater, a pixel-art courtroom game where even a bowl of soup can land someone in front of a judge. Read the evidence, question defendants, and decide who walks and who serves a sentence. By the time the evening paper comes out, you’ll know who had to live with your ruling. The clerk will be pleased that you signed in the right box.",
     "sections": []
    }
+  },
+  {
+   "id": "boundary",
+   "title": "Boundary",
+   "category": "play",
+   "status": "Free · Plays in your browser",
+   "hook": "AI got banned. The work didn't.",
+   "description": "A darkly funny interactive story about a voice actor after AI is banned from creative work. Free, plays in your browser, about 40 minutes, seven endings.",
+   "accent": "#d9644a",
+   "secret": false,
+   "completed": true,
+   "progress": {
+    "remaining": null,
+    "testing": "No ETA",
+    "release": "No ETA",
+    "hours": "About 40 minutes to play"
+   },
+   "cover": "media/projects/boundary/cover.webp",
+   "cover_size": [
+    630,
+    500
+   ],
+   "logo": null,
+   "gallery_shape": "square",
+   "gallery": [
+    "media/projects/boundary/gallery/boundary-1.webp",
+    "media/projects/boundary/gallery/boundary-2.webp",
+    "media/projects/boundary/gallery/boundary-3.webp",
+    "media/projects/boundary/gallery/boundary-4.webp",
+    "media/projects/boundary/gallery/boundary-5.webp",
+    "media/projects/boundary/gallery/boundary-6.webp",
+    "media/projects/boundary/gallery/boundary-7.webp"
+   ],
+   "trailer": null,
+   "trailers": [
+    {
+     "type": "youtube",
+     "id": "rjQaQICL5r8",
+     "title": "the Boundary trailer",
+     "poster": "media/projects/boundary/trailer-1-poster.webp"
+    },
+    {
+     "type": "youtube",
+     "id": "dKeCgKIu-jc",
+     "title": "the second Boundary trailer",
+     "poster": "media/projects/boundary/trailer-2-poster.webp"
+    }
+   ],
+   "live_url": "https://brok3nbydesign.itch.io/boundary",
+   "live_label": "Play free on itch.io ↗",
+   "old_url": null,
+   "page": {
+    "source": null,
+    "kicker": "FREE · PLAYS IN YOUR BROWSER",
+    "genres": "Interactive story • Dark comedy • Free browser game",
+    "lead": "A darkly funny interactive story about a voice actor after AI is banned from creative work. The studio still wants every line, every variation and the overnight turnaround, and now one person has to do all of it. About 40 minutes, seven endings.",
+    "sections": [
+     {
+      "heading": "At a glance",
+      "items": [
+       {
+        "type": "li",
+        "text": "Free, and it plays in your browser."
+       },
+       {
+        "type": "li",
+        "text": "About 40 minutes."
+       },
+       {
+        "type": "li",
+        "text": "Seven endings."
+       },
+       {
+        "type": "li",
+        "text": "On itch.io: brok3nbydesign.itch.io/boundary"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
