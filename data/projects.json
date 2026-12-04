@@ -1225,7 +1225,7 @@
    "id": "boundary",
    "title": "Boundary",
    "category": "play",
-   "status": "Free · Plays in your browser",
+   "status": "Out now · Free on itch.io",
    "hook": "AI got banned. The work didn't.",
    "description": "A darkly funny interactive story about a voice actor after AI is banned from creative work. Free, plays in your browser, about 40 minutes, seven endings.",
    "accent": "#d9644a",
@@ -1270,6 +1270,7 @@
    ],
    "live_url": "https://brok3nbydesign.itch.io/boundary",
    "live_label": "Play free on itch.io ↗",
+   "itch_embed_id": null,
    "old_url": null,
    "page": {
     "source": null,
