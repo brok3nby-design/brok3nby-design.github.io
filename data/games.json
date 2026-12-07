@@ -11,6 +11,14 @@
   },
   {
    "slot": 2,
+   "id": "by-order-of-the-bench",
+   "title": "By Order of the Bench",
+   "route": "/games/by-order-of-the-bench",
+   "label_texture": "covers/by-order-of-the-bench.png",
+   "exhibit": "Future: this game's own miniature exhibit."
+  },
+  {
+   "slot": 3,
    "id": "bid-and-buried",
    "title": "Bid & Buried",
    "route": "/games/bid-and-buried",
@@ -18,7 +26,7 @@
    "exhibit": "Future: miniature storage locker or auction-themed exhibit."
   },
   {
-   "slot": 3,
+   "slot": 4,
    "id": "speck",
    "title": "Speck",
    "route": "/games/speck",
@@ -26,20 +34,12 @@
    "exhibit": "Future: this game's own miniature exhibit."
   },
   {
-   "slot": 4,
+   "slot": 5,
    "id": "pocket-wilds",
    "title": "Pocket Wilds",
    "route": "/games/pocket-wilds",
    "label_texture": "covers/pocket-wilds.png",
    "exhibit": "Future: this game's own miniature exhibit."
-  },
-  {
-   "slot": 5,
-   "id": "doqi",
-   "title": "DOQI",
-   "route": "/games/doqi",
-   "label_texture": "covers/doqi.png",
-   "exhibit": "Future: miniature 1950s corporate office terminal or strange invention."
   }
  ]
 }
