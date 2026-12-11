@@ -2,6 +2,31 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-10",
+   "project": "by-order-of-the-bench",
+   "text": "Bigger trials across several chapters, and a new mix of smaller cases woven through the days."
+  },
+  {
+   "date": "2026-12-10",
+   "project": "by-order-of-the-bench",
+   "text": "Fresh art arriving, plus polish for smaller screens."
+  },
+  {
+   "date": "2026-12-10",
+   "project": "under-the-radar",
+   "text": "Quiet progress behind the scenes."
+  },
+  {
+   "date": "2026-12-09",
+   "project": "by-order-of-the-bench",
+   "text": "A big round of plain-words help across the whole game, plus new ways to look back over your past work."
+  },
+  {
+   "date": "2026-12-08",
+   "project": "by-order-of-the-bench",
+   "text": "Easier reading: a bigger, clearer close-up view with read-aloud, plus plain-words help notes and a replay button."
+  },
+  {
    "date": "2026-12-07",
    "project": "by-order-of-the-bench",
    "text": "A fresh new moment between hearings, plus bigger, clearer verdict screens."
