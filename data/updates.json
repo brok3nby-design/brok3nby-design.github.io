@@ -2,6 +2,26 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-11",
+   "project": "by-order-of-the-bench",
+   "text": "A new opening film and hand-made scenes ahead of the big trials."
+  },
+  {
+   "date": "2026-12-11",
+   "project": "by-order-of-the-bench",
+   "text": "A fresh colour pass across the whole game."
+  },
+  {
+   "date": "2026-12-11",
+   "project": "speck",
+   "text": "Redrawn, busier towns and a big round of polish and fixes."
+  },
+  {
+   "date": "2026-12-11",
+   "project": "pocket-wilds",
+   "text": "An early test of a fresh art style."
+  },
+  {
    "date": "2026-12-10",
    "project": "by-order-of-the-bench",
    "text": "Bigger trials across several chapters, and a new mix of smaller cases woven through the days."
