@@ -2,6 +2,21 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-13",
+   "project": "by-order-of-the-bench",
+   "text": "A big round of new features and new voice lines across the courtroom."
+  },
+  {
+   "date": "2026-12-13",
+   "project": "by-order-of-the-bench",
+   "text": "Trailers sorted and tidied."
+  },
+  {
+   "date": "2026-12-13",
+   "project": "glass-and-fortune",
+   "text": "A new gameplay trailer, plus softer, smoother companion portraits."
+  },
+  {
    "date": "2026-12-12",
    "project": "by-order-of-the-bench",
    "text": "New hand-made scenes and fresh art for the smaller cases."
