@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Arcology · Brok3n by Design</title>
+<meta name="description" content="Every part of Brok3n by Design as a neon shop inside one tower block at night. Drag to look around, tap a shop, or use the plain list.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/media/studio/neon/favicon.ico" sizes="any">
+<link rel="icon" href="/media/studio/neon/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/media/studio/neon/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#140516;--deep:#0b020d;--ink:#FFF1DC;--dim:#c9b6c4;--ember:#FF4826;--amber:#FFBC78}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(5vw,16px,env(safe-area-inset-right,0px)) 14px max(5vw,16px,env(safe-area-inset-left,0px));background:var(--deep)}
+header b{font-weight:800;font-size:18px;color:var(--ink);text-shadow:0 0 12px #ff482699}
+header a.home{text-decoration:none}
+header span{font-size:13px;color:var(--amber);border:1px solid #ffbc7866;border-radius:99px;padding:2px 10px}
+#stage{position:relative;height:min(78vh,820px);min-height:440px;background:var(--deep)}
+#c{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#tip{position:absolute;pointer-events:none;padding:4px 10px;border-radius:6px;background:#140516e6;color:var(--ink);font-size:13px;font-weight:700;border:1px solid #ff482688;transform:translate(-50%,-140%)}
+#panel{position:absolute;left:max(16px,env(safe-area-inset-left,0px));bottom:16px;width:min(360px,calc(100% - 32px));background:#140516f0;border:1px solid #ff482677;border-radius:14px;padding:18px 18px 16px;box-shadow:0 0 40px #ff48262a}
+#panel h2{margin:0 0 2px;font-size:22px;line-height:1.1}
+#panel .fl{font-size:13px;color:var(--amber);margin:0 0 8px}
+#panel p{margin:0 0 12px;color:var(--dim);font-size:15px}
+#panel .go[aria-disabled=true]{background:#3a1a40;color:var(--dim);pointer-events:none}
+#panel .go{display:inline-block;text-decoration:none;background:var(--ember);color:var(--bg);font-weight:800;border-radius:8px;padding:10px 14px;font-size:15px}
+#panel button.x{position:absolute;right:8px;top:8px;width:36px;height:36px;border:0;border-radius:8px;background:transparent;color:var(--dim);font-size:20px;cursor:pointer}
+#hint{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:14px;font-size:13px;color:var(--dim);background:#14051699;padding:4px 10px;border-radius:6px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(30px,4.5vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800}
+.lede{color:var(--dim);max-width:62ch;margin:0 0 28px}
+.floors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;max-width:1240px}
+.floor{background:#1d0a20;border-radius:12px;padding:16px}
+.floor h3{margin:0 0 10px;font-size:15px;color:var(--amber);font-weight:700}
+.floor a,.floor button{text-decoration:none;display:flex;justify-content:space-between;gap:8px;width:100%;min-height:44px;align-items:center;text-align:left;background:transparent;border:0;border-top:1px solid #ffffff14;color:var(--ink);font:600 15px Manrope,system-ui,sans-serif;padding:8px 2px;cursor:pointer}
+.floor a small,.floor button small{color:var(--dim);font-weight:500;font-size:13px}
+.floor a:hover,.floor a:focus-visible,.floor button:hover,.floor button:focus-visible{color:var(--amber);outline:none}
+footer{color:var(--dim);font-size:13px}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lb{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform;font:800 12px/1 Manrope,system-ui,sans-serif;padding:3px 7px;border-radius:5px;background:#140516d9;border:1px solid currentColor;text-shadow:0 0 8px currentColor}
+.lb.dim{opacity:.55}
+@media(max-width:600px){.lb{font-size:10px;padding:2px 5px}}
+#err{display:none;padding:40px 20px;text-align:center;color:var(--dim)}
+@media(max-width:600px){#hint{display:none}#panel{bottom:10px;padding:14px}}
+</style>
+</head>
+<body>
+
+<header><a href="/" class="home"><b>BROK3N BY DESIGN</b></a><span>The Arcology · preview</span></header>
+<div id="stage">
+  <canvas id="c" aria-label="3D arcology. Use the list of shops below the scene to open any shop."></canvas>
+  <div id="hint">Drag to look around · tap a shop</div>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="tip" hidden></div>
+  <div id="panel" hidden><button class="x" id="px" aria-label="Close">×</button><h2 id="pt"></h2><div class="fl" id="pf"></div><p id="pd"></p><a class="go" id="pg" href="/"></a></div>
+  <div id="err">The 3D scene could not start here. Every shop is in the list below.</div>
+</div>
+<section class="band">
+  <h1>One tower, every part of the studio</h1>
+  <p class="lede">The whole studio lives inside one walled arcology. Each game and section is a lit shop on its own floor, from the street market up to the penthouse. The same shops as plain links, for anyone who would rather skip the 3D:</p>
+  <div class="floors" id="list"></div>
+</section>
+<footer class="band">An early preview. The finished Arcology will be modelled in detail, like the desk. <a href="/" style="color:var(--amber)">Back to the desk</a></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script>
+{
+const EMBER=0xFF4826, AMBER=0xFFBC78, IVORY=0xFFF1DC, CYAN=0x5CE1E6;
+const FLOORS=['Street market','Level 1 · The Shelf','Level 2 · The Workbench','Level 3 · Released','Level 4 · Studio','Penthouse','Roof'];
+// wall: L left, B back, R right; slot -1/0/1 along the wall
+const SHOPS=[
+ {n:'Gatehouse',u:'/',f:0,w:'F',s:0,c:EMBER,sign:'B3',d:'The way in. The neon B3 sign hangs over the gate.',go:'Home (the desk)'},
+ {n:'Graffiti',u:'/graffiti/',f:0,w:'L',s:0,c:CYAN,sign:'GRAFFITI',d:'A tagged wall in the street market. Opens the live Graffiti wall.',go:'Graffiti wall'},
+ {n:'Press kit',u:'/press/',f:0,w:'B',s:0,c:IVORY,sign:'PRINT SHOP',d:'A print shop with logos, screenshots and fact sheets for press and streamers.',go:'Press kit'},
+ {n:'Pocket Wilds',u:'/games/pocket-wilds/',f:0,w:'R',s:0,c:AMBER,sign:'BACK SOON',d:'Shutter down. The shop is closed for now; the sign says back soon.',go:'Pocket Wilds page',shut:1},
+ {n:'Bid & Buried',u:'/games/bid-and-buried/',f:1,w:'L',s:0,c:AMBER,sign:'AUCTION',d:'An auction house full of locker doors. Opens the Bid & Buried page.',go:'Bid & Buried page'},
+ {n:'DOQI',u:'/games/doqi/',f:1,w:'B',s:-1,c:CYAN,sign:'DOQI',d:'The Department of Questionable Inventions, a terminal booth with a quiz on the screen.',go:'DOQI page'},
+ {n:'Speck',u:'/games/speck/',f:1,w:'B',s:1,c:AMBER,sign:'SPECK',d:'A pixel arcade where the smallest thing on the shelf is the hero.',go:'Speck page'},
+ {n:'???',f:1,w:'R',s:0,c:0x553355,sign:'NO ENTRY',d:'A service door with no handle. Someone with a Passport might know the way in.',go:'Locked',secret:1},
+ {n:'The Relative',u:'/games/the-relative/',f:2,w:'L',s:0,c:EMBER,sign:'THE RELATIVE',d:'A small flat with the lights on. On the Workbench: opens The Relative page.',go:'The Relative page'},
+ {n:'Glass & Fortune',u:'/games/glass-and-fortune/',f:2,w:'B',s:0,c:EMBER,sign:'GLASS & FORTUNE',d:'A holo fortune parlour with a masked cat at the table. On the Workbench: opens the Glass & Fortune page.',go:'Glass & Fortune page',big:1},
+ {n:'By Order of the Bench',u:'/games/by-order-of-the-bench/',f:2,w:'R',s:0,c:EMBER,sign:'THE BENCH',d:'A courtroom with the gavel up. On the Workbench: opens the By Order of the Bench page.',go:'Bench page'},
+ {n:'Neighbor films',u:'/Neighbor/',f:3,w:'L',s:0,c:AMBER,sign:'CINEMA',d:'A tiny cinema showing the Neighbor films.',go:'Neighbor films'},
+ {n:'Boundary',u:'/games/boundary/',f:3,w:'B',s:0,c:CYAN,sign:'BOUNDARY',d:'A recording booth with the red light on. Released: play Boundary.',go:'Boundary page'},
+ {n:'R&D lab',u:'/rnd/',f:4,w:'L',s:0,c:CYAN,sign:'R&D',d:'A lab of half-built ideas: The Maze, Macabre Dolls, Juicebox.',go:'R&D Files'},
+ {n:'Studio Updates',u:'/updates/',f:4,w:'B',s:0,c:AMBER,sign:'NEWS',d:'A news ticker with the newest line from every game.',go:'Studio Updates'},
+ {n:'Passport office',u:'/passport/',f:4,w:'R',s:0,c:IVORY,sign:'PASSPORT',d:'Stamp the secrets you have found around the studio.',go:'Passport'},
+ {n:'About the studio',u:'/about/',f:5,w:'B',s:0,c:IVORY,sign:'ABOUT',d:'The penthouse: who makes these games and how.',go:'About'},
+ {n:'WRFM',u:'/wrfm/',f:6,w:'RT',s:0,c:AMBER,sign:'WRFM',d:'A pirate radio mast on the roof, always on air. Opens the WRFM station.',go:'WRFM live'},
+ {n:'Socials',u:'/follow/',f:6,w:'LT',s:0,c:CYAN,sign:'SIGNAL',d:'A signal tower: Bluesky, TikTok and itch.io.',go:'Follow links'},
+];
+const hex=c=>'#'+c.toString(16).padStart(6,'0');
+
+// plain list
+const byF={};SHOPS.forEach((s,i)=>(byF[s.f]=byF[s.f]||[]).push([s,i]));
+document.getElementById('list').innerHTML=Object.keys(byF).map(f=>`<div class="floor"><h3>${FLOORS[f]}</h3>${byF[f].map(([s,i])=>(s.u?`<a href="${s.u}">${s.n}<small>${s.go}</small></a>`:`<button data-i="${i}">${s.n}<small>${s.go}</small></button>`)).join('')}</div>`).join('');
+
+const panel=document.getElementById('panel');
+function show(i){const s=SHOPS[i];document.getElementById('pt').textContent=s.n;document.getElementById('pf').textContent=FLOORS[s.f];document.getElementById('pd').textContent=s.d;const pg=document.getElementById('pg');pg.textContent=s.secret?'Locked':'Open: '+s.go;if(s.u){pg.href=s.u;pg.removeAttribute('aria-disabled');}else{pg.removeAttribute('href');pg.setAttribute('aria-disabled','true');}panel.hidden=false;}
+document.getElementById('px').onclick=()=>{panel.hidden=true;focusOn(null)};
+
+let focusOn=()=>{};
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;show(i);focusOn(i);document.getElementById('stage').scrollIntoView({behavior:'smooth',block:'start'});});
+
+function start(){
+ if(!window.THREE||!THREE.OrbitControls)throw new Error('no three');
+ const canvas=document.getElementById('c'),stage=document.getElementById('stage');
+ const R=new THREE.WebGLRenderer({canvas,antialias:true});
+ R.setPixelRatio(Math.min(devicePixelRatio,2));
+ R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.1;
+ const scene=new THREE.Scene();scene.background=new THREE.Color(0x0b020d);scene.fog=new THREE.FogExp2(0x1a0620,0.0105);
+ const cam=new THREE.PerspectiveCamera(42,1,0.5,400);
+ const ctl=new THREE.OrbitControls(cam,canvas);
+ ctl.enableDamping=true;ctl.minDistance=18;ctl.maxDistance=150;ctl.minPolarAngle=0.55;ctl.maxPolarAngle=1.5;ctl.minAzimuthAngle=-1.05;ctl.maxAzimuthAngle=1.05;ctl.enablePan=false;
+ const HOME={p:new THREE.Vector3(16,38,88),t:new THREE.Vector3(0,22,-2)};let homeSet=false;
+ cam.position.copy(HOME.p);ctl.target.copy(HOME.t);
+
+ scene.add(new THREE.HemisphereLight(0x6a3a7a,0x120412,0.55));
+ const moon=new THREE.DirectionalLight(0x8fa8ff,0.35);moon.position.set(-30,60,40);scene.add(moon);
+ const coreLight=new THREE.PointLight(AMBER,2.2,60,1.6);coreLight.position.set(0,14,-2);scene.add(coreLight);
+ const streetLight=new THREE.PointLight(EMBER,1.6,50,1.8);streetLight.position.set(0,10,10);scene.add(streetLight);
+
+ const std=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:0.85,metalness:0.15},o));
+ const glow=c=>new THREE.MeshBasicMaterial({color:c});
+ const box=(w,h,d,m,x,y,z,p=scene)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);p.add(b);return b;};
+
+ // facade window texture
+ function winTex(cols,rows,seed){const cv=document.createElement('canvas');cv.width=256;cv.height=256;const g=cv.getContext('2d');g.fillStyle='#1b0a1e';g.fillRect(0,0,256,256);let r=seed;const rnd=()=>(r=(r*9301+49297)%233280)/233280;const cw=256/cols,rh=256/rows;for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const v=rnd();g.fillStyle=v>0.72?(v>0.93?'#ff7a4d':'#ffcf96'):(v>0.55?'#3a1b40':'#120614');g.fillRect(x*cw+cw*0.22,y*rh+rh*0.25,cw*0.56,rh*0.5);}const t=new THREE.CanvasTexture(cv);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;return t;}
+ const facade=(seed,rx,ry)=>{const t=winTex(8,8,seed);t.repeat.set(rx,ry);return std(0xffffff,{map:t,emissive:0xffffff,emissiveMap:t,emissiveIntensity:0.55,roughness:0.9});};
+ const shell=std(0x2a1230);
+
+ // ground: wet street
+ const ground=new THREE.Mesh(new THREE.PlaneGeometry(400,400),std(0x0e0410,{roughness:0.55,metalness:0.4}));ground.rotation.x=-Math.PI/2;scene.add(ground);
+
+ // the arcology: back wall plus two side wings that open outward, so every shop faces the street
+ const FH=6,NF=6,H=FH*NF,IN=12,TH=8,A=0.62,LS=24; // inner half-width, wall thickness, wing angle, wing length
+ box(2*IN+2*TH,H,TH,shell,0,H/2,-IN-TH/2); // back
+ const fb=new THREE.Mesh(new THREE.PlaneGeometry(2*IN+2*TH,H),facade(7,5,6));fb.position.set(0,H/2,-IN-TH-0.05);fb.rotation.y=Math.PI;scene.add(fb);
+ const WING={};
+ [-1,1].forEach(sx=>{
+   const c=new THREE.Vector3(sx*IN,0,-IN),dir=new THREE.Vector3(sx*Math.sin(A),0,Math.cos(A)),nrm=new THREE.Vector3(-sx*Math.cos(A),0,Math.sin(A));
+   WING[sx]={c,dir,nrm,ry:sx>0?-(Math.PI/2-A):(Math.PI/2-A)};
+   const ctr=c.clone().addScaledVector(dir,LS/2).addScaledVector(nrm,-TH/2);
+   const w=box(TH,H,LS+TH*0.6,shell,ctr.x,H/2,ctr.z);w.rotation.y=sx*A;
+   const of=new THREE.Mesh(new THREE.PlaneGeometry(LS,H),facade(sx>0?11:23,4,6));of.position.copy(c.clone().addScaledVector(dir,LS/2).addScaledVector(nrm,-TH-0.05)).setY(H/2);of.rotation.y=WING[sx].ry+Math.PI;scene.add(of);
+   const end=c.clone().addScaledVector(dir,LS).addScaledVector(nrm,-TH/2);WING[sx].end=end;
+   const fr=new THREE.Mesh(new THREE.PlaneGeometry(TH,H),facade(31+sx,1.2,6));fr.position.copy(end.clone().addScaledVector(dir,0.3*TH+0.05)).setY(H/2);fr.rotation.y=sx*A;scene.add(fr);
+ });
+ // stepped upper towers
+ const tiers=[[26,10,14,0,-15],[18,10,11,0,-16],[11,12,8,0,-16.5]];let ty=H;
+ tiers.forEach(([w,h,d,x,z],i)=>{box(w,h,d,shell,x,ty+h/2,z);const f=new THREE.Mesh(new THREE.PlaneGeometry(w,h),facade(40+i,w/6,h/6));f.position.set(x,ty+h/2,z+d/2+0.05);scene.add(f);box(w+0.4,0.25,d+0.4,glow(EMBER),x,ty+h,z);ty+=h;});
+ box(0.4,14,0.4,std(0x55305a),0,ty+7,-16.5);const mastTip=box(0.9,0.9,0.9,glow(EMBER),0,ty+14.4,-16.5);
+ // corner towers for roof props
+ [-1,1].forEach(sx=>{const e=WING[sx].end.clone().addScaledVector(WING[sx].dir,-3.5);const t=box(7,8,7,shell,e.x,H+4,e.z);t.rotation.y=sx*A;});
+ // vertical billboard
+ function signTex(txt,col,w=1024,h=256,vertical=false){const cv=document.createElement('canvas');cv.width=w;cv.height=h;const g=cv.getContext('2d');g.fillStyle='rgba(20,5,22,0.92)';g.fillRect(0,0,w,h);g.strokeStyle=col;g.lineWidth=h*0.05;g.strokeRect(g.lineWidth,g.lineWidth,w-2*g.lineWidth,h-2*g.lineWidth);g.fillStyle=col;g.textAlign='center';g.textBaseline='middle';
+   if(vertical){const n=txt.length,step=h/(n+1);g.font=`800 ${Math.min(w*0.62,step*0.9)}px Manrope, sans-serif`;[...txt].forEach((ch,i)=>g.fillText(ch,w/2,step*(i+1)));}
+   else{let fs=h*0.56;g.font=`800 ${fs}px Manrope, sans-serif`;while(g.measureText(txt).width>w*0.86&&fs>10){fs-=4;g.font=`800 ${fs}px Manrope, sans-serif`;}g.fillText(txt,w/2,h/2+fs*0.04);}
+   const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;return t;}
+ const vb=new THREE.Mesh(new THREE.PlaneGeometry(3.2,22),new THREE.MeshBasicMaterial({map:signTex('BROK3N',hex(EMBER),160,1100,true),toneMapped:false}));{const e=WING[-1].end.clone().addScaledVector(WING[-1].dir,-3).addScaledVector(WING[-1].nrm,-TH-0.3);vb.position.set(e.x,H-12,e.z);vb.rotation.y=WING[-1].ry+Math.PI;}scene.add(vb);
+ const vb2=new THREE.Mesh(new THREE.PlaneGeometry(3.2,22),new THREE.MeshBasicMaterial({map:signTex('DESIGN',hex(AMBER),160,1100,true),toneMapped:false}));{const e=WING[1].end.clone().addScaledVector(WING[1].dir,-3).addScaledVector(WING[1].nrm,-TH-0.3);vb2.position.set(e.x,H-12,e.z);vb2.rotation.y=WING[1].ry+Math.PI;}scene.add(vb2);
+
+ // balconies with neon edges on every floor
+ for(let f=1;f<NF;f++){const y=f*FH,edge=glow(f===2?EMBER:0x7a3a6a);
+   box(2*IN,0.4,2.2,std(0x3a1a40),0,y,-IN+1.1);box(2*IN,0.12,0.12,edge,0,y+0.2,-IN+2.2);
+   [-1,1].forEach(sx=>{const W_=WING[sx],m=W_.c.clone().addScaledVector(W_.dir,LS/2+1);
+     const b1=box(2.2,0.4,LS-2,std(0x3a1a40),0,y,0);b1.position.copy(m.clone().addScaledVector(W_.nrm,1.1)).setY(y);b1.rotation.y=sx*A;
+     const b2=box(0.12,0.12,LS-2,edge,0,y+0.2,0);b2.position.copy(m.clone().addScaledVector(W_.nrm,2.2)).setY(y+0.2);b2.rotation.y=sx*A;});}
+ // atrium core
+ const core=new THREE.Mesh(new THREE.CylinderGeometry(0.9,1.4,H+6,24,1,true),new THREE.MeshBasicMaterial({color:AMBER,transparent:true,opacity:0.25,side:THREE.DoubleSide,toneMapped:false}));core.position.set(0,(H+6)/2,-2);scene.add(core);
+ const coreIn=box(0.25,H+6,0.25,glow(0xffd8a8),0,(H+6)/2,-2);
+ const rings=[];for(let i=0;i<5;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(1.8,0.07,8,40),glow(i%2?EMBER:AMBER));r.rotation.x=Math.PI/2;r.position.set(0,4+i*7,-2);scene.add(r);rings.push(r);}
+ // front gate wall: low wall from each wing end to the gate
+ const GZ=WING[1].end.z+2;
+ [-1,1].forEach(sx=>{const e=WING[sx].end,x0=sx*4.5,len=Math.hypot(e.x-x0,e.z-GZ);const g=box(len,2.4,1.2,shell,(e.x+x0)/2,1.2,(e.z+GZ)/2);const gl=box(len,0.12,0.12,glow(EMBER),(e.x+x0)/2,2.45,(e.z+GZ)/2);gl.rotation.y=-Math.atan2(e.z-GZ,e.x-x0);g.rotation.y=-Math.atan2(e.z-GZ,e.x-x0);});
+ box(1.2,9,1.6,shell,-4.5,4.5,GZ);box(1.2,9,1.6,shell,4.5,4.5,GZ);box(10.2,2,1.6,shell,0,8,GZ);
+ // shops
+ const hits=[],signs=[];
+ const place=s=>{
+   if(s.w==='F')return{p:new THREE.Vector3(0,8,GZ+1.05),ry:0,face:new THREE.Vector3(0,0,1)};
+   if(s.w==='LT'||s.w==='RT'){const sx=s.w==='LT'?-1:1,e=WING[sx].end.clone().addScaledVector(WING[sx].dir,-3.5);return{p:new THREE.Vector3(e.x,H+8,e.z),ry:0,face:new THREE.Vector3(0,0,1),roof:1};}
+   const y=s.f*FH+0.2;
+   if(s.w==='B')return{p:new THREE.Vector3(s.s*7.5+(s.s===0&&!s.big?-6:0),y,-IN),ry:0,face:new THREE.Vector3(0,0,1)};
+   const sx=s.w==='L'?-1:1,W_=WING[sx];const p=W_.c.clone().addScaledVector(W_.dir,LS*0.5+s.s*6).setY(y);return{p,ry:W_.ry,face:W_.nrm.clone()};
+ };
+ SHOPS.forEach((s,i)=>{
+   const P=place(s);const g=new THREE.Group();g.position.copy(P.p);g.rotation.y=P.ry;scene.add(g);
+   const W=s.big?10:(s.w==='B'&&s.s!==0?6:7),Hh=4.6;
+   if(s.w==='F'){ // gate sign only
+     const m=new THREE.Mesh(new THREE.PlaneGeometry(5,2.2),new THREE.MeshBasicMaterial({map:signTex('B3',hex(EMBER),512,224),toneMapped:false}));m.position.set(0,0.2,0.02);g.add(m);signs.push([m,s]);
+     const hb=new THREE.Mesh(new THREE.BoxGeometry(8,9,3),new THREE.MeshBasicMaterial({visible:false}));hb.position.set(0,-3.5,0);g.add(hb);hits.push([hb,i]);s.P=P;return;}
+   if(P.roof){ // roof props
+     if(s.n==='WRFM'){box(0.5,12,0.5,std(0x6a4070),0,6,0,g);for(let k=0;k<4;k++){const r=new THREE.Mesh(new THREE.TorusGeometry(1+k*0.6,0.06,6,30),glow(AMBER));r.position.y=12;r.rotation.x=Math.PI/2;g.add(r);rings.push(r);}}
+     else{box(3,6,3,std(0x2a1230),0,3,0,g);const d=new THREE.Mesh(new THREE.SphereGeometry(1.6,20,12,0,Math.PI*2,0,Math.PI/2),glow(CYAN));d.position.y=6;g.add(d);}
+     const m=new THREE.Mesh(new THREE.PlaneGeometry(5,1.3),new THREE.MeshBasicMaterial({map:signTex(s.sign,hex(s.c)),toneMapped:false}));m.position.set(0,1.2,3.6);g.add(m);signs.push([m,s]);
+     const hb=new THREE.Mesh(new THREE.BoxGeometry(6,14,6),new THREE.MeshBasicMaterial({visible:false}));hb.position.y=6;g.add(hb);hits.push([hb,i]);s.P=P;return;}
+   // recess
+   const lit=!s.shut&&!s.secret;
+   const back=new THREE.Mesh(new THREE.PlaneGeometry(W-0.6,Hh-0.6),new THREE.MeshBasicMaterial({color:lit?new THREE.Color(s.c).multiplyScalar(0.28):new THREE.Color(0x120614)}));back.position.set(0,Hh/2,0.05);g.add(back);
+   // frame
+   const fm=lit?glow(s.c):std(0x2a1230);
+   box(W,0.15,0.3,fm,0,Hh,0.3,g);box(0.15,Hh,0.3,fm,-W/2,Hh/2,0.3,g);box(0.15,Hh,0.3,fm,W/2,Hh/2,0.3,g);
+   if(lit){for(let k=0;k<3;k++){box(0.8,1.1+((i+k)%3)*0.5,0.8,std(0x24102a),-W/2+1.4+k*(W-2.8)/2,0.6+((i+k)%3)*0.25,0.8,g);} }
+   if(s.shut){for(let k=0;k<9;k++)box(W-0.4,0.38,0.1,std(0x4a3550,{metalness:0.6,roughness:0.5}),0,0.35+k*0.46,0.45,g);}
+   if(s.secret){box(1.6,3,0.2,std(0x2e2234,{metalness:0.5}),0,1.5,0.2,g);box(0.3,0.3,0.05,glow(0x7a1020),0.5,1.6,0.33,g);}
+   const sw=s.big?8:Math.min(W-1,5.6);
+   const m=new THREE.Mesh(new THREE.PlaneGeometry(sw,sw/4),new THREE.MeshBasicMaterial({map:signTex(s.sign,hex(s.c)),toneMapped:false,transparent:true,opacity:s.secret?0.55:1}));m.position.set(0,Hh+sw/8+0.25,0.5);g.add(m);signs.push([m,s]);
+   const hb=new THREE.Mesh(new THREE.BoxGeometry(W,Hh+sw/4+0.8,2.4),new THREE.MeshBasicMaterial({visible:false}));hb.position.set(0,(Hh+sw/4+0.8)/2,1);g.add(hb);hits.push([hb,i]);s.P=P;
+ });
+
+ // name labels that float over each shop
+ const lbWrap=document.getElementById('labels'),LB=SHOPS.map((s,i)=>{if(!s.P)return null;const d=document.createElement('div');d.className='lb'+(s.shut||s.secret?' dim':'');d.textContent=s.secret?'NO ENTRY':s.n;d.style.color=hex(s.secret?0xb08ab0:s.c===0xFFF1DC?0xFFF1DC:s.c);lbWrap.appendChild(d);
+   const a=s.P.p.clone();if(s.w==='F')a.y+=1.6;else if(s.P.roof)a.y+=s.n==='WRFM'?10:8.2;else a.y+=6.6;return{d,a};});
+ const v3=new THREE.Vector3();
+ function placeLabels(){const w=stage.clientWidth,h=stage.clientHeight;LB.forEach(L=>{if(!L)return;v3.copy(L.a).project(cam);const off=v3.z>1||Math.abs(v3.x)>1.05||Math.abs(v3.y)>1.05;L.d.style.display=off?'none':'';if(!off)L.d.style.transform=`translate(${(v3.x*0.5+0.5)*w}px,${(-v3.y*0.5+0.5)*h}px) translate(-50%,-100%)`;});}
+ // rain
+ const RN=1600,rp=new Float32Array(RN*6);
+ for(let i=0;i<RN;i++){const x=(Math.random()-0.5)*120,y=Math.random()*90,z=(Math.random()-0.5)*90+10;rp.set([x,y,z,x-0.15,y-1.4,z],i*6);}
+ const rg=new THREE.BufferGeometry();rg.setAttribute('position',new THREE.BufferAttribute(rp,3));
+ const rain=new THREE.LineSegments(rg,new THREE.LineBasicMaterial({color:0x9ab8ff,transparent:true,opacity:0.22}));scene.add(rain);
+ // drones
+ const drones=[];for(let i=0;i<6;i++){const d=new THREE.Mesh(new THREE.SphereGeometry(0.35,10,8),glow(i%2?CYAN:EMBER));scene.add(d);drones.push({d,r:5+i*1.6,h:8+i*4.5,s:0.25+i*0.05,o:i});}
+ // street sign stalls outside
+ [[-22,EMBER],[22,CYAN],[-30,AMBER],[30,EMBER]].forEach(([x,c],k)=>{box(4,3,3,std(0x24102a),x,1.5,16+k,scene);box(4.2,0.15,0.15,glow(c),x,3.1,17.6+k);});
+
+ // bloom
+ const comp=new THREE.EffectComposer(R);comp.addPass(new THREE.RenderPass(scene,cam));
+ const bloom=new THREE.UnrealBloomPass(new THREE.Vector2(1,1),0.85,0.5,0.62);comp.addPass(bloom);
+
+ function size(){const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);comp.setSize(w,h);cam.aspect=w/h;cam.fov=w<600?55:42;cam.updateProjectionMatrix();if(!homeSet){homeSet=true;const k=cam.aspect<0.8?1.22:1;if(cam.aspect<0.8)HOME.t.y=20;HOME.p=HOME.t.clone().add(HOME.p.clone().sub(HOME.t).multiplyScalar(k));cam.position.copy(HOME.p);}}
+ new ResizeObserver(size).observe(stage);size();
+
+ // picking
+ const ray=new THREE.Raycaster(),mp=new THREE.Vector2(),tip=document.getElementById('tip');let hover=-1,downAt=null;
+ const pick=e=>{const r=canvas.getBoundingClientRect();mp.set(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(mp,cam);const h=ray.intersectObjects(hits.map(x=>x[0]));return h.length?hits.find(x=>x[0]===h[0].object)[1]:-1;};
+ canvas.addEventListener('pointermove',e=>{const i=pick(e);hover=i;canvas.style.cursor=i>=0?'pointer':'grab';if(i>=0){const r=stage.getBoundingClientRect();tip.hidden=false;tip.textContent=SHOPS[i].n;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';}else tip.hidden=true;});
+ canvas.addEventListener('pointerleave',()=>{tip.hidden=true;hover=-1;});
+ canvas.addEventListener('pointerdown',e=>downAt=[e.clientX,e.clientY]);
+ canvas.addEventListener('pointerup',e=>{if(!downAt)return;const moved=Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1]);downAt=null;if(moved>6)return;const i=pick(e);if(i>=0){show(i);focusOn(i);}});
+
+ // camera moves
+ let goal=null;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ focusOn=i=>{if(i==null){goal={p:HOME.p.clone(),t:HOME.t.clone()};return;}const s=SHOPS[i];if(!s.P)return;const P=s.P;const t=P.p.clone().add(new THREE.Vector3(0,P.roof?6:3,0));if(s.w==='F')t.y=3;const p=t.clone().add(P.face.clone().multiplyScalar(P.roof?30:24)).add(new THREE.Vector3(P.face.z*(P.p.x>=0?14:-14),P.roof?6:4,0));goal={p,t};if(reduce){cam.position.copy(p);ctl.target.copy(t);goal=null;}};
+ ctl.addEventListener('start',()=>goal=null);
+
+ const clock=new THREE.Clock();
+ (function loop(){const dt=Math.min(clock.getDelta(),0.05),t=clock.elapsedTime;
+   if(goal){cam.position.lerp(goal.p,0.06);ctl.target.lerp(goal.t,0.06);if(cam.position.distanceTo(goal.p)<0.1)goal=null;}
+   ctl.update();
+   if(!reduce){const a=rg.attributes.position.array;for(let i=0;i<RN;i++){let o=i*6;a[o+1]-=dt*38;a[o+4]-=dt*38;if(a[o+4]<0){a[o+1]+=90;a[o+4]+=90;}}rg.attributes.position.needsUpdate=true;
+     drones.forEach(q=>{const k=t*q.s+q.o;q.d.position.set(Math.cos(k)*q.r,q.h+Math.sin(k*2)*0.6,-2+Math.sin(k)*q.r*0.8);});
+     rings.forEach((r,k)=>r.scale.setScalar(1+0.06*Math.sin(t*2+k)));core.material.opacity=panel.hidden?0.2+0.08*Math.sin(t*1.5):0.05;mastTip.visible=(t%1.4)<1.1;}
+   signs.forEach(([m,s],k)=>{const on=hover>=0&&SHOPS[hover]===s;m.scale.setScalar(on?1.12:1);});
+   coreIn.visible=panel.hidden;comp.render();placeLabels();requestAnimationFrame(loop);})();
+}
+const go=()=>{try{start();}catch(e){console.error(e);document.getElementById('c').hidden=true;document.getElementById('hint').hidden=true;document.getElementById('err').style.display='block';}};
+(document.fonts&&document.fonts.load?document.fonts.load('800 40px Manrope').catch(()=>{}):Promise.resolve()).then(go,go);
+}
+</script>
+</body>
+</html>
