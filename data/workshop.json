@@ -1,0 +1,43 @@
+{
+  "_note": "The Workshop page (/workshop): small free tools the studio makes for other makers. Public text only. A tool with \"status\": \"soon\" shows a Coming soon card with no links; set it to \"out\" and add \"get\" (and \"try\" if there is a demo) when its GitHub page is public.",
+  "tools": [
+    {
+      "id": "graffiti",
+      "name": "Graffiti",
+      "kind": "Pixel art guestbook",
+      "status": "out",
+      "version": "v1.0",
+      "pitch": "A guestbook for any website. Visitors draw a tiny picture, sign their name and pick a square on a shared wall.",
+      "points": [
+        "171 starter drawings to begin from",
+        "Find a signature, take a tour, report and hide",
+        "Runs on your own computer, or free on Cloudflare"
+      ],
+      "try": { "label": "Try the live wall", "href": "https://graffiti.brok3nbydesign.com/?draw=1" },
+      "get": { "label": "Get it on GitHub", "href": "https://github.com/brok3nby-design/graffiti-guestbook" },
+      "license": "Free and open source (MIT)"
+    },
+    {
+      "id": "squint",
+      "name": "Squint",
+      "kind": "For VS Code",
+      "status": "soon",
+      "pitch": "Spots the copy-paste line you forgot to change. Select a few look-alike lines and Squint underlines the odd one out, with the fix right beside it.",
+      "points": [
+        "Works in VS Code, or as a web page that runs offline",
+        "Never runs your code and never uploads anything"
+      ]
+    },
+    {
+      "id": "lastgood",
+      "name": "lastgood",
+      "kind": "For the terminal",
+      "status": "soon",
+      "pitch": "Remembers the last command that worked in each project. When it stops working, it shows what changed since.",
+      "points": [
+        "Spots new tool versions, missing settings, a different branch and more",
+        "Mac and Linux, in bash or zsh"
+      ]
+    }
+  ]
+}
