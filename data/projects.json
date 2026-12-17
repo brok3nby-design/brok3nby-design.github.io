@@ -1040,7 +1040,7 @@
    "category": "play",
    "status": "Live guestbook",
    "hook": "Draw something small. Leave it behind.",
-   "description": "A shared pixel-art guestbook where every visitor can draw, sign, and leave a permanent mark on the wall.",
+   "description": "A shared pixel-art guestbook: draw a tiny picture or remix one of 171 starters, sign it, and find your mark again any time.",
    "accent": "#ff5b38",
    "secret": false,
    "completed": false,
@@ -1062,18 +1062,18 @@
     "source": "graffiti.html",
     "kicker": "01 / DRAW",
     "genres": null,
-    "lead": "A living pixel-art guestbook for Brok3n by Design. Every visitor gets one tiny canvas, a name, and a permanent place on the wall.",
+    "lead": "A living pixel-art guestbook for Brok3n by Design. Draw a tiny picture or start from one of 171 editable starters, sign your name, and leave it on the shared wall. Then search for any signature, or take the tour from the very first mark to the newest.",
     "sections": [
      {
       "heading": "Overview",
       "items": [
        {
         "type": "p",
-        "text": "Draw a tiny piece of pixel art, add your name and a message, and leave something behind for the next visitor. Graffiti brings every contribution together in one shared guestbook, with a guided tour through the people and pictures on the wall."
+        "text": "Draw a tiny piece of pixel art, or pick one of 171 starters and make it your own. Add a name and a short message, choose a square, and leave something behind for the next visitor."
        },
        {
         "type": "p",
-        "text": "The public wall is live. Draw something small, sign it, and leave it behind."
+        "text": "The public wall is live. View it, sign it, look up a friend's signature, or let the tour walk you through every mark in the order it was left."
        }
       ]
      },
@@ -1090,11 +1090,19 @@
        },
        {
         "type": "h3",
-        "text": "Live Count"
+        "text": "171 Starters to Remix"
        },
        {
         "type": "p",
-        "text": "See how many people have signed before you."
+        "text": "Begin from a frog, a ghost, a robot and many more, then edit every pixel. Add words with the text stamp, mirror, fill and tilt."
+       },
+       {
+        "type": "h3",
+        "text": "Find a Signature"
+       },
+       {
+        "type": "p",
+        "text": "Search names and messages, or open My signatures to find your own marks again."
        },
        {
         "type": "h3",
@@ -1102,7 +1110,15 @@
        },
        {
         "type": "p",
-        "text": "Visit every artist and message one at a time."
+        "text": "Play through the wall from the first signature to the newest, one mark at a time."
+       },
+       {
+        "type": "h3",
+        "text": "Keep Your Drawing"
+       },
+       {
+        "type": "p",
+        "text": "Save your picture as a PNG, or as an editable file you can open again later."
        }
       ]
      },
@@ -1119,7 +1135,7 @@
        },
        {
         "type": "p",
-        "text": "Use a simple pixel studio to paint an icon, a face, a creature, or whatever fits."
+        "text": "Use the pixel studio to paint an icon, a face, a creature, or start from one of 171 starters."
        },
        {
         "type": "p",
@@ -1143,7 +1159,7 @@
        },
        {
         "type": "p",
-        "text": "See the total signer count, then move through every contribution one by one."
+        "text": "Search by name or message, jump to a surprise signature, or play the tour from the first mark to the newest."
        }
       ]
      },
@@ -1152,20 +1168,35 @@
       "items": [
        {
         "type": "p",
-        "text": "The wall is live."
+        "text": "A bigger, friendlier wall is live: 171 editable starters, text stamps, a signature finder and an auto-playing tour."
        },
        {
         "type": "p",
-        "text": "Drawings and signatures save to the shared guestbook immediately, and the wall checks for new contributions every minute."
-       },
-       {
-        "type": "p",
-        "text": "Open Graffiti and Sign ↗"
+        "text": "Every signature already on the wall stayed exactly where it was left."
        }
       ]
      }
     ]
-   }
+   },
+   "live_links": [
+    {
+     "label": "View the Wall ↗",
+     "href": "https://graffiti.brok3nbydesign.com/"
+    },
+    {
+     "label": "Sign the Wall ↗",
+     "href": "https://graffiti.brok3nbydesign.com/?draw=1",
+     "primary": true
+    },
+    {
+     "label": "Find a Signature ↗",
+     "href": "https://graffiti.brok3nbydesign.com/?find=1"
+    },
+    {
+     "label": "Take the Tour ↗",
+     "href": "https://graffiti.brok3nbydesign.com/?tour=1"
+    }
+   ]
   },
   {
    "id": "the-relative",
