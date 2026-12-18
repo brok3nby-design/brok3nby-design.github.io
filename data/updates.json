@@ -2,6 +2,46 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-16",
+   "project": "glass-and-fortune",
+   "text": "A batch of new animations and a little polish on how the cards look."
+  },
+  {
+   "date": "2026-12-16",
+   "project": "by-order-of-the-bench",
+   "text": "A fresh look for the start of each day, smoother pacing into the big moments, and a few small fixes."
+  },
+  {
+   "date": "2026-12-16",
+   "project": "the-relative",
+   "text": "A big writing day: the first act drafted to the end and the second well under way, plus a full set of new room and prop art."
+  },
+  {
+   "date": "2026-12-16",
+   "project": "graffiti",
+   "text": "A new version of the guestbook is live, with easier ways to browse and find signatures."
+  },
+  {
+   "date": "2026-12-15",
+   "project": "glass-and-fortune",
+   "text": "A little extra polish on how the cards look."
+  },
+  {
+   "date": "2026-12-15",
+   "project": "the-relative",
+   "text": "Comic-style close-ups, a round of funnier writing, and the whole game mapped out from start to finish."
+  },
+  {
+   "date": "2026-12-14",
+   "project": "by-order-of-the-bench",
+   "text": "A friendlier start for new players and a big round of quality-of-life polish."
+  },
+  {
+   "date": "2026-12-14",
+   "project": "the-relative",
+   "text": "A scene's art finished and in the game, plus the first close-up views of items."
+  },
+  {
    "date": "2026-12-13",
    "project": "by-order-of-the-bench",
    "text": "A big round of new features and new voice lines across the courtroom."
