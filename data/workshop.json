@@ -38,6 +38,17 @@
         "Spots new tool versions, missing settings, a different branch and more",
         "Mac and Linux, in bash or zsh"
       ]
+    },
+    {
+      "id": "solopulse",
+      "name": "SoloPulse",
+      "kind": "GitHub dashboard",
+      "status": "soon",
+      "pitch": "One calm view of every repo you run on your own. See which issues and pull requests need you, pick a focus for the week, and get a progress update ready to post.",
+      "points": [
+        "Runs on your own computer; your GitHub key stays in the tab and goes only to GitHub",
+        "Public and private weekly summaries, ready to copy"
+      ]
     }
   ]
 }
