@@ -13,8 +13,14 @@
         "Find a signature, take a tour, report and hide",
         "Runs on your own computer, or free on Cloudflare"
       ],
-      "try": { "label": "Try the live wall", "href": "https://graffiti.brok3nbydesign.com/?draw=1" },
-      "get": { "label": "Get it on GitHub", "href": "https://github.com/brok3nby-design/graffiti-guestbook" },
+      "try": {
+        "label": "Try the live wall",
+        "href": "https://graffiti.brok3nbydesign.com/?draw=1"
+      },
+      "get": {
+        "label": "Get it on GitHub",
+        "href": "https://github.com/brok3nby-design/graffiti-guestbook"
+      },
       "license": "Free and open source (MIT)"
     },
     {
@@ -48,6 +54,17 @@
       "points": [
         "Runs on your own computer; your GitHub key stays in the tab and goes only to GitHub",
         "Public and private weekly summaries, ready to copy"
+      ]
+    },
+    {
+      "id": "release-narrator",
+      "name": "Release Narrator",
+      "kind": "Claude Code skill",
+      "status": "soon",
+      "pitch": "Drafts your changelog, release notes and posts from what you actually finished. You approve every word.",
+      "points": [
+        "Works from your real git and GitHub history, not a prompt",
+        "Keeps your voice and a \"never mention\" list; no server, no account, no key"
       ]
     }
   ]
