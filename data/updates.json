@@ -2,6 +2,41 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-19",
+   "project": "workshop",
+   "text": "A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code."
+  },
+  {
+   "date": "2026-12-18",
+   "project": "by-order-of-the-bench",
+   "text": "Clearer guidance through the biggest courtroom moments."
+  },
+  {
+   "date": "2026-12-18",
+   "project": "the-relative",
+   "text": "A full round of script polish, and fresh character art coming in."
+  },
+  {
+   "date": "2026-12-17",
+   "project": "glass-and-fortune",
+   "text": "New trailer cuts are coming together."
+  },
+  {
+   "date": "2026-12-17",
+   "project": "by-order-of-the-bench",
+   "text": "Smoother pacing going into the big moments."
+  },
+  {
+   "date": "2026-12-17",
+   "project": "the-relative",
+   "text": "A milestone day: the whole story is now drafted from start to finish, and new character art is coming in."
+  },
+  {
+   "date": "2026-12-17",
+   "project": "pocket-wilds",
+   "text": "A little world planning behind the scenes."
+  },
+  {
    "date": "2026-12-16",
    "project": "glass-and-fortune",
    "text": "A batch of new animations and a little polish on how the cards look."
