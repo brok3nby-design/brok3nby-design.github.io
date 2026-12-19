@@ -27,12 +27,22 @@
       "id": "squint",
       "name": "Squint",
       "kind": "For VS Code",
-      "status": "soon",
+      "status": "out",
+      "version": "v0.2.0",
       "pitch": "Spots the copy-paste line you forgot to change. Select a few look-alike lines and Squint underlines the odd one out, with the fix right beside it.",
       "points": [
         "Works in VS Code, or as a web page that runs offline",
         "Never runs your code and never uploads anything"
-      ]
+      ],
+      "try": {
+        "label": "Try it: download the offline page",
+        "href": "https://github.com/brok3nby-design/squint/releases/latest/download/index.html"
+      },
+      "get": {
+        "label": "Get it on GitHub",
+        "href": "https://github.com/brok3nby-design/squint"
+      },
+      "license": "Free and open source (MIT)"
     },
     {
       "id": "lastgood",
