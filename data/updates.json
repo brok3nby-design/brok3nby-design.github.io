@@ -2,6 +2,26 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-24",
+   "project": "wrfm",
+   "text": "New video: WRFM 97.1 in 60 seconds, the radio station for people who code."
+  },
+  {
+   "date": "2026-12-23",
+   "project": "glass-and-fortune",
+   "text": "A fresh look for the game's website, and work on a new gameplay trailer."
+  },
+  {
+   "date": "2026-12-23",
+   "project": "by-order-of-the-bench",
+   "text": "A big round of new voice work, and clearer wording in the courtroom."
+  },
+  {
+   "date": "2026-12-23",
+   "project": "the-relative",
+   "text": "More rooms built, finished art going in, and new voice lines."
+  },
+  {
    "date": "2026-12-22",
    "project": "glass-and-fortune",
    "text": "Smoother moving card art, and clearer card details across the screens."
