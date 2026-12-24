@@ -239,7 +239,7 @@
     "media/projects/wrfm/gallery/wrfm_06.webp",
     "media/projects/wrfm/gallery/wrfm_07.webp"
    ],
-   "trailer": null,
+   "trailer": { "type": "youtube", "id": "ibLdrZhr2Ok", "title": "WRFM 97.1 in 60 seconds" },
    "live_url": "https://brok3nby-design.github.io/wrfm/",
    "old_url": "/wrfm.html",
    "page": {
