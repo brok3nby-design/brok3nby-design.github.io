@@ -2,6 +2,11 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-25",
+   "project": "glass-and-fortune",
+   "text": "The game's website now has sound: try the glass dice, the playable hand and the card pack."
+  },
+  {
    "date": "2026-12-24",
    "project": "glass-and-fortune",
    "text": "The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens."
