@@ -21,16 +21,34 @@
    "cover": "media/projects/glass-and-fortune/glass-and-fortune.webp",
    "logo": null,
    "gallery": [
-    "media/projects/glass-and-fortune/gallery/glass-01.webp",
-    "media/projects/glass-and-fortune/gallery/glass-02.webp",
-    "media/projects/glass-and-fortune/gallery/glass-03.webp",
-    "media/projects/glass-and-fortune/gallery/glass-04.webp",
-    "media/projects/glass-and-fortune/gallery/glass-05.webp",
-    "media/projects/glass-and-fortune/gallery/glass-06.webp",
-    "media/projects/glass-and-fortune/gallery/glass-07.webp"
+    "media/projects/glass-and-fortune/gallery/table-01-title.webp",
+    "media/projects/glass-and-fortune/gallery/table-02-table.webp",
+    "media/projects/glass-and-fortune/gallery/table-03-dice-selected.webp",
+    "media/projects/glass-and-fortune/gallery/table-04-scoring.webp",
+    "media/projects/glass-and-fortune/gallery/table-05-pack-open.webp",
+    "media/projects/glass-and-fortune/gallery/table-06-trade.webp",
+    "media/projects/glass-and-fortune/gallery/table-07-cabinet.webp",
+    "media/projects/glass-and-fortune/gallery/table-08-late-reading.webp",
+    "media/projects/glass-and-fortune/gallery/table-09-companions.webp"
    ],
-   "trailer": null,
-   "live_url": null,
+   "trailer": {
+    "type": "youtube",
+    "id": "ODpmJAbZwdY",
+    "title": "the Glass & Fortune gameplay trailer",
+    "poster": "media/projects/glass-and-fortune/gallery/table-01-title.webp"
+   },
+   "live_url": "https://glassandfortune.com/",
+   "live_links": [
+    {
+     "label": "Visit the game's website ↗",
+     "href": "https://glassandfortune.com/",
+     "primary": true
+    },
+    {
+     "label": "Get the Steam reminder ↗",
+     "href": "https://glassandfortune.com/#remind"
+    }
+   ],
    "old_url": "/glass-and-fortune.html",
    "page": {
     "source": "glass-and-fortune.html",
@@ -43,7 +61,7 @@
       "items": [
        {
         "type": "p",
-        "text": "A dark tabletop roguelike about glass dice, tempting risks, and a masked fortune-teller with opinions. Bend the roll. Cheat fate."
+        "text": "A roguelike dice game in a candlelit parlour. Roll five glass dice, change what they say, and talk your way through twelve Readings with Morrow, a masked cat who has seen every trick."
        }
       ]
      },
@@ -52,7 +70,7 @@
       "items": [
        {
         "type": "p",
-        "text": "Roll the dice, weigh your options, and decide when to push your luck. Each run invites you back to the table for one more chance."
+        "text": "Every die has a number and a colour, and both count. Spend Favour to turn a number, tint a colour or recast a die. Then cast your hand and let your Charms and Curios pile on. Reach the target before your casts run out, and the next Reading opens."
        }
       ]
      }
