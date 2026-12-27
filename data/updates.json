@@ -3,6 +3,16 @@
  "updates": [
   {
    "date": "2026-12-27",
+   "project": "studio",
+   "text": "The studio desk has its own page now, with a lot more room to poke around."
+  },
+  {
+   "date": "2026-12-27",
+   "project": "studio",
+   "text": "The Games page is sorted better, and there is a new corner for things that turn up out of nowhere."
+  },
+  {
+   "date": "2026-12-27",
    "project": "party-wall",
    "text": "Meet Party Wall, a small story game about two siblings and the wall between them. It has its own page now."
   },
