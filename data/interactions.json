@@ -153,13 +153,13 @@
    "object": "STICKY_* (a sticky note on the monitors)",
    "action": "focus+panel",
    "panel": {
-    "eyebrow": "STICKY NOTE · R&D",
+    "eyebrow": "STICKY NOTE · LOOSE IDEA",
     "title": "The Maze",
     "text": "The world remembers the roll."
    },
    "button": {
     "label": "Read the file",
-    "route": "/rnd#labyrinth-fate"
+    "route": "/out-of-nowhere#labyrinth-fate"
    }
   },
   "note_macabre-dolls": {
@@ -167,13 +167,13 @@
    "object": "STICKY_* (a sticky note on the monitors)",
    "action": "focus+panel",
    "panel": {
-    "eyebrow": "STICKY NOTE · R&D",
+    "eyebrow": "STICKY NOTE · LOOSE IDEA",
     "title": "Macabre Dolls",
     "text": "Every doll has a past."
    },
    "button": {
     "label": "Read the file",
-    "route": "/rnd#macabre-dolls"
+    "route": "/out-of-nowhere#macabre-dolls"
    }
   },
   "note_juicebox": {
@@ -181,13 +181,13 @@
    "object": "STICKY_* (a sticky note on the monitors)",
    "action": "focus+panel",
    "panel": {
-    "eyebrow": "STICKY NOTE · R&D",
+    "eyebrow": "STICKY NOTE · LOOSE IDEA",
     "title": "Juicebox",
     "text": "Small format. Strange possibilities."
    },
    "button": {
     "label": "Read the file",
-    "route": "/rnd#juicebox"
+    "route": "/out-of-nowhere#juicebox"
    }
   },
   "note_the-relative": {
@@ -195,13 +195,13 @@
    "object": "STICKY_* (a sticky note on the monitors)",
    "action": "focus+panel",
    "panel": {
-    "eyebrow": "STICKY NOTE · R&D",
+    "eyebrow": "STICKY NOTE",
     "title": "The Relative",
     "text": "An ordinary week that refuses to stay ordinary."
    },
    "button": {
-    "label": "Read the file",
-    "route": "/rnd#the-relative"
+    "label": "Open the game page",
+    "route": "/games/the-relative"
    }
   },
   "note_by-order-of-the-bench": {
@@ -209,13 +209,13 @@
    "object": "STICKY_* (a sticky note on the monitors)",
    "action": "focus+panel",
    "panel": {
-    "eyebrow": "STICKY NOTE · R&D",
+    "eyebrow": "STICKY NOTE",
     "title": "By Order of the Bench",
     "text": "Even a bowl of soup can land someone in front of a judge."
    },
    "button": {
-    "label": "Read the file",
-    "route": "/rnd#by-order-of-the-bench"
+    "label": "Open the game page",
+    "route": "/games/by-order-of-the-bench"
    }
   },
   "boundary": {
