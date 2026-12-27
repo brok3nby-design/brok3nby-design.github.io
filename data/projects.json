@@ -842,7 +842,7 @@
    "secret": false,
    "completed": false,
    "progress": {
-    "remaining": 25,
+    "remaining": null,
     "testing": "No ETA",
     "release": "No ETA",
     "hours": "Approx. 40 hours"
