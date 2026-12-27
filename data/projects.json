@@ -82,7 +82,7 @@
    "id": "bid-and-buried",
    "title": "Bid & Buried",
    "category": "development",
-   "status": "On the Shelf",
+   "status": "Waiting its turn",
    "hook": "Buy blind. Dig deep. Get rich.",
    "description": "Peek inside a locker, buy it, dig front to back, and choose what earns space in your van.",
    "accent": "#f4bc70",
@@ -140,7 +140,7 @@
    "id": "speck",
    "title": "Speck",
    "category": "development",
-   "status": "On the Shelf",
+   "status": "Waiting its turn",
    "hook": "Start small. Leave something behind.",
    "description": "A shared survival sandbox about beginning as almost nothing, shaping the objects around you, and turning an empty patch of world into home.",
    "accent": "#a6e8ae",
@@ -203,7 +203,7 @@
    "id": "under-the-radar",
    "title": "Under the Radar",
    "category": "development",
-   "status": "On the Shelf",
+   "status": "Waiting its turn",
    "hook": "Your next favourite is one you’ve never heard of.",
    "description": "Follow your curiosity into a world of quiet surprises and unexpected connections. Some things are worth a closer look.",
    "accent": "#e9bd79",
@@ -689,7 +689,7 @@
    "id": "pocket-wilds",
    "title": "Pocket Wilds",
    "category": "development",
-   "status": "On the Shelf",
+   "status": "Waiting its turn",
    "hook": "Explore the wilds. Face the dice.",
    "description": "A retro fantasy adventure where free-roaming exploration gives way to tactical dice battles when a boss seals the door.",
    "accent": "#ffd166",
@@ -769,7 +769,7 @@
    "id": "doqi",
    "title": "DOQI",
    "category": "experiments",
-   "status": "On the Shelf",
+   "status": "Waiting its turn",
    "hook": "Your answers have been filed.",
    "description": "The Department of Questionable Inventions: a satirical personality game about ridiculous decisions and their consequences.",
    "accent": "#a4c9ff",
@@ -1069,6 +1069,7 @@
     "hours": "Not yet reported"
    },
    "cover": "media/projects/graffiti/graffiti.webp",
+   "cover_size": [1536, 864],
    "logo": null,
    "gallery": [
     "media/projects/graffiti/gallery/graffiti.webp"
@@ -1363,9 +1364,9 @@
    "id": "party-wall",
    "title": "Party Wall",
    "category": "games",
-   "status": "New · On the Shelf",
+   "status": "New · In the making",
    "hook": "You got half the house. She got the light switch.",
-   "description": "A small, funny story game about two siblings, a brick wall down the middle of the house, and a language made of knocks.",
+   "description": "A small, funny story game about two siblings, one house, and the brick wall down the middle of it.",
    "accent": "#f0b24a",
    "secret": false,
    "completed": false,
@@ -1378,14 +1379,11 @@
    "cover": "media/projects/party-wall/party-wall.webp",
    "logo": null,
    "gallery": [
-    "media/projects/party-wall/gallery/01-you-knock-she-answers.webp",
     "media/projects/party-wall/gallery/02-the-first-night.webp",
-    "media/projects/party-wall/gallery/03-the-notebook.webp",
     "media/projects/party-wall/gallery/04-mr-pruitt-listens.webp",
     "media/projects/party-wall/gallery/05-hot-water.webp",
     "media/projects/party-wall/gallery/06-both-hands.webp",
-    "media/projects/party-wall/gallery/07-the-cat-comes-through.webp",
-    "media/projects/party-wall/gallery/08-blackout.webp"
+    "media/projects/party-wall/gallery/07-the-cat-comes-through.webp"
    ],
    "trailer": null,
    "live_url": null,
@@ -1394,7 +1392,7 @@
     "source": null,
     "kicker": null,
     "genres": "Point-and-click story game · Pixel art",
-    "lead": "Your father's will cut the house in half, and a wall went up the middle. You haven't spoken to your sister in eleven years. Knock on the bricks, make up a language, and get your lamp back. The switch is on her side.",
+    "lead": "Your father's will cut the house in half, and a wall went up the middle. You haven't spoken to your sister in eleven years. Your lamp is on your side. The switch is on hers.",
     "sections": [
      {
       "heading": "About the game",
@@ -1406,21 +1404,8 @@
        {
         "type": "p",
         "text": "It's a quiet, dry, slightly sad comedy, told in pixel art lit lamp by lamp. You can't see her side, only chalk drawings of what you imagine is going on over there."
-       }
-      ]
-     },
-     {
-      "heading": "How it plays",
-      "items": [
-       {
-        "type": "p",
-        "text": "Knock a rhythm on the wall, and it can become a word. Your sister listens, has a guess at what you mean, and does something about it. After a while she starts using your words on you."
        },
-       {
-        "type": "p",
-        "text": "Everything takes two. Your lamp is on her switch, and hers is on yours. You have the cold tap and she has the hot. If you want a bath, somebody has to ask."
-       },
-       {
+      {
         "type": "p",
         "text": "Mr Pruitt, the solicitor, drops in to check you still aren't speaking. Best to look as if you aren't. There is also one cat, fed on both sides."
        }
@@ -1428,7 +1413,7 @@
      }
     ]
    },
-   "shelf": "shelf",
+   "shelf": "nowhere",
    "shelf_line": "New to the studio and still in the making. More to show when it's ready.",
    "no_exhibit": true
   }
