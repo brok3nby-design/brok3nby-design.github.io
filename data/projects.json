@@ -1358,6 +1358,79 @@
      }
     ]
    }
+  },
+  {
+   "id": "party-wall",
+   "title": "Party Wall",
+   "category": "games",
+   "status": "New · On the Shelf",
+   "hook": "You got half the house. She got the light switch.",
+   "description": "A small, funny story game about two siblings, a brick wall down the middle of the house, and a language made of knocks.",
+   "accent": "#f0b24a",
+   "secret": false,
+   "completed": false,
+   "progress": {
+    "remaining": null,
+    "testing": "No ETA",
+    "release": "No ETA",
+    "hours": "Not yet reported"
+   },
+   "cover": "media/projects/party-wall/party-wall.webp",
+   "logo": null,
+   "gallery": [
+    "media/projects/party-wall/gallery/01-you-knock-she-answers.webp",
+    "media/projects/party-wall/gallery/02-the-first-night.webp",
+    "media/projects/party-wall/gallery/03-the-notebook.webp",
+    "media/projects/party-wall/gallery/04-mr-pruitt-listens.webp",
+    "media/projects/party-wall/gallery/05-hot-water.webp",
+    "media/projects/party-wall/gallery/06-both-hands.webp",
+    "media/projects/party-wall/gallery/07-the-cat-comes-through.webp",
+    "media/projects/party-wall/gallery/08-blackout.webp"
+   ],
+   "trailer": null,
+   "live_url": null,
+   "old_url": null,
+   "page": {
+    "source": null,
+    "kicker": null,
+    "genres": "Point-and-click story game · Pixel art",
+    "lead": "Your father's will cut the house in half, and a wall went up the middle. You haven't spoken to your sister in eleven years. Knock on the bricks, make up a language, and get your lamp back. The switch is on her side.",
+    "sections": [
+     {
+      "heading": "About the game",
+      "items": [
+       {
+        "type": "p",
+        "text": "Your father left everything to the two of you, and the solicitor took that literally. You got the left half of the house, the left half of the piano and the picture off the television. Your sister got the rest, including the sound."
+       },
+       {
+        "type": "p",
+        "text": "It's a quiet, dry, slightly sad comedy, told in pixel art lit lamp by lamp. You can't see her side, only chalk drawings of what you imagine is going on over there."
+       }
+      ]
+     },
+     {
+      "heading": "How it plays",
+      "items": [
+       {
+        "type": "p",
+        "text": "Knock a rhythm on the wall, and it can become a word. Your sister listens, has a guess at what you mean, and does something about it. After a while she starts using your words on you."
+       },
+       {
+        "type": "p",
+        "text": "Everything takes two. Your lamp is on her switch, and hers is on yours. You have the cold tap and she has the hot. If you want a bath, somebody has to ask."
+       },
+       {
+        "type": "p",
+        "text": "Mr Pruitt, the solicitor, drops in to check you still aren't speaking. Best to look as if you aren't. There is also one cat, fed on both sides."
+       }
+      ]
+     }
+    ]
+   },
+   "shelf": "shelf",
+   "shelf_line": "New to the studio and still in the making. More to show when it's ready.",
+   "no_exhibit": true
   }
  ]
 }
