@@ -2,6 +2,26 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-27",
+   "project": "party-wall",
+   "text": "Meet Party Wall, a small story game about two siblings and the wall between them. It has its own page now."
+  },
+  {
+   "date": "2026-12-26",
+   "project": "by-order-of-the-bench",
+   "text": "New settings, larger text sizes and a calmer main menu."
+  },
+  {
+   "date": "2026-12-26",
+   "project": "by-order-of-the-bench",
+   "text": "Clearer screens, and a round of polish."
+  },
+  {
+   "date": "2026-12-26",
+   "project": "glass-and-fortune",
+   "text": "New rewards for players to earn."
+  },
+  {
    "date": "2026-12-25",
    "project": "glass-and-fortune",
    "text": "The game's website now has sound: try the glass dice, the playable hand and the card pack."
