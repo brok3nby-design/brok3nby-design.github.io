@@ -2,6 +2,11 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-28",
+   "project": "studio",
+   "text": "The About page has a new layout, and almost everything on the desk in there now opens something. Have a poke around."
+  },
+  {
    "date": "2026-12-27",
    "project": "studio",
    "text": "The About page has a new room: somebody is at the desk, and the things on the walls open up. One of them isn't on the list."
