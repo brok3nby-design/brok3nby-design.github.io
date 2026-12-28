@@ -216,6 +216,8 @@
     "hours": "Not yet reported"
    },
    "cover": null,
+   "cover_tall": "media/projects/under-the-radar/poster.webp",
+   "cover_tall_position": "50% 0%",
    "logo": "media/projects/under-the-radar/Under_Radar_logo.webp",
    "gallery": [],
    "trailer": null,
