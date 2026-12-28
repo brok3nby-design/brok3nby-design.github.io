@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-12-28",
+   "project": "party-wall",
+   "text": "The opening is clearer now, and easier to settle into."
+  },
+  {
+   "date": "2026-12-28",
    "project": "studio",
    "text": "The About page has a new layout, and almost everything on the desk in there now opens something. Have a poke around."
   },
