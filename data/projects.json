@@ -1069,6 +1069,8 @@
     "hours": "Not yet reported"
    },
    "cover": "media/projects/graffiti/graffiti.webp",
+   "cover_tall": "media/projects/graffiti/poster.webp",
+   "cover_tall_position": "50% 20%",
    "cover_size": [1536, 864],
    "logo": null,
    "gallery": [
@@ -1296,6 +1298,8 @@
     "hours": "About 40 minutes to play"
    },
    "cover": "media/projects/boundary/cover.webp",
+   "cover_tall": "media/projects/boundary/poster.webp",
+   "cover_tall_position": "50% 100%",
    "cover_size": [
     630,
     500
