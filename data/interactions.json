@@ -159,7 +159,7 @@
    },
    "button": {
     "label": "Read the file",
-    "route": "/out-of-nowhere#labyrinth-fate"
+    "route": "/games#labyrinth-fate"
    }
   },
   "note_macabre-dolls": {
@@ -173,7 +173,7 @@
    },
    "button": {
     "label": "Read the file",
-    "route": "/out-of-nowhere#macabre-dolls"
+    "route": "/games#macabre-dolls"
    }
   },
   "note_juicebox": {
@@ -187,7 +187,7 @@
    },
    "button": {
     "label": "Read the file",
-    "route": "/out-of-nowhere#juicebox"
+    "route": "/games#juicebox"
    }
   },
   "note_the-relative": {
