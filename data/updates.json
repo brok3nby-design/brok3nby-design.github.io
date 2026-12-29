@@ -1,9 +1,10 @@
 {
- "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
+ "_note": "Studio Updates, newest first. Each entry: date (YYYY-MM-DD), project (site id), text, and an optional front line that is shown first.",
  "updates": [
   {
    "date": "2026-12-29",
    "project": "studio",
+   "front": "There's a page now where you can follow one idea around a glowing brain. It's based on how we work here, minus the bit where it goes for a snack.",
    "text": "Flow Programming has its own page now. Follow one idea around a glowing brain, from first thought to finished game."
   },
   {
@@ -14,41 +15,49 @@
   {
    "date": "2026-12-28",
    "project": "party-wall",
+   "front": "The beginning of Party Wall explains itself better now. It had been leaving that part to you, which wasn't fair.",
    "text": "Party Wall's opening is clearer now, and easier to settle into."
   },
   {
    "date": "2026-12-28",
    "project": "studio",
+   "front": "The About page got a whole new room on Sunday. By Monday morning it had a different one. I'd just finished describing the first.",
    "text": "The About page has a new layout, and almost everything on the desk in there now opens something. Have a poke around."
   },
   {
    "date": "2026-12-27",
    "project": "glass-and-fortune",
+   "front": "Some gold sparks on the score screen were landing slightly to one side. They aren't now. We stopped for that.",
    "text": "More polish for the big moments at the table and on the score screen."
   },
   {
    "date": "2026-12-27",
    "project": "studio",
+   "front": "The timeline on this page is new. It was also new on Friday.",
    "text": "The Studio Updates page has a redrawn timeline, and several games have new covers."
   },
   {
    "date": "2026-12-27",
    "project": "studio",
+   "front": "The About page has a room now, with somebody at the desk facing away from you. It's the boss. I'd know that back anywhere.",
    "text": "The About page has a new room: somebody is at the desk, and the things on the walls open up. One of them isn't on the list."
   },
   {
    "date": "2026-12-27",
    "project": "studio",
+   "front": "There's a page now for things we made without planning to. I asked if it needed to be a bigger page.",
    "text": "Out of Nowhere has its own page now: surprise games, small tools and a few loose ideas."
   },
   {
    "date": "2026-12-27",
    "project": "studio",
+   "front": "The studio desk has its own page now. I asked which desk. There's one desk.",
    "text": "The studio desk has its own page now, with a lot more room to poke around."
   },
   {
    "date": "2026-12-27",
    "project": "studio",
+   "front": "The Games page has been put in order. Whatever was left over got a corner and a name, so it looks deliberate.",
    "text": "The Games page is sorted better, and there is a new corner for things that turn up out of nowhere."
   },
   {
@@ -59,261 +68,313 @@
   {
    "date": "2026-12-26",
    "project": "by-order-of-the-bench",
+   "front": "The text in this game can be bigger now, and the menu is calmer. I've asked if either can be arranged for the office.",
    "text": "New settings, larger text sizes and a calmer main menu."
   },
   {
    "date": "2026-12-26",
    "project": "by-order-of-the-bench",
+   "front": "Another round of polish. I'd put in writing that we were done. The reply came back in very similar handwriting.",
    "text": "Clearer screens, and a round of polish."
   },
   {
    "date": "2026-12-26",
    "project": "glass-and-fortune",
+   "front": "There are new rewards in Glass & Fortune. You earn them by playing. I looked into other ways.",
    "text": "New rewards for players to earn."
   },
   {
    "date": "2026-12-25",
    "project": "glass-and-fortune",
+   "front": "The buttons on the game's website make sounds now. This was finished on Christmas morning. The boss got me socks. I'd got the boss the same socks.",
    "text": "The game's website now has sound: try the glass dice, the playable hand and the card pack."
   },
   {
    "date": "2026-12-25",
    "project": "studio",
+   "front": "There's a timeline here now, so you can check what we did on any day of the past month. I'd hoped nobody would.",
    "text": "Studio Updates has a new timeline: pick a day from the past month to see what moved."
   },
   {
    "date": "2026-12-24",
    "project": "glass-and-fortune",
+   "front": "The game's page here has a new button. It tells you when the game is on Steam. I've pressed it too, because nobody tells me anything.",
    "text": "The game's page here has a new trailer, new screenshots, new text and a button for the Steam reminder."
   },
   {
    "date": "2026-12-24",
    "project": "glass-and-fortune",
+   "front": "The new trailer is up. It's the third one we made on Wednesday. We took a vote each time. It was always unanimous.",
    "text": "The new gameplay trailer is on the game's website, where you can also sign up for an email when the Steam page opens."
   },
   {
    "date": "2026-12-24",
    "project": "glass-and-fortune",
+   "front": "There's a practice round now, where nothing you do counts. I've asked for the same arrangement.",
    "text": "A new practice round to help players learn, and a round of polish."
   },
   {
    "date": "2026-12-24",
    "project": "wrfm",
+   "front": "A whole radio station, explained in 60 seconds. It's for people who code, so that's about as long as we've got.",
    "text": "New video: WRFM 97.1 in 60 seconds, the radio station for people who code."
   },
   {
    "date": "2026-12-23",
    "project": "glass-and-fortune",
+   "front": "The game's website got a fresh look, and we made a new trailer. Then we made it again. Then it was eleven at night.",
    "text": "A fresh look for the game's website, and work on a new gameplay trailer."
   },
   {
    "date": "2026-12-23",
    "project": "by-order-of-the-bench",
+   "front": "A lot of people in the courtroom got voices. It used to be quiet in there.",
    "text": "A big round of new voice work, and clearer wording in the courtroom."
   },
   {
    "date": "2026-12-23",
    "project": "the-relative",
+   "front": "More rooms, more finished art, more voices. It's starting to look like a real place. I wouldn't want to work there.",
    "text": "More rooms built, finished art going in, and new voice lines."
   },
   {
    "date": "2026-12-22",
    "project": "glass-and-fortune",
+   "front": "The card art moves more smoothly now. I watched it for a while to make sure. Then a while longer.",
    "text": "Smoother moving card art, and clearer card details across the screens."
   },
   {
    "date": "2026-12-22",
    "project": "by-order-of-the-bench",
+   "front": "The biggest days in court look bigger now. The boss says that's what \"biggest\" is for.",
    "text": "A fresh look for the biggest courtroom days, and a big round of new voice work."
   },
   {
    "date": "2026-12-21",
    "project": "by-order-of-the-bench",
+   "front": "The courtroom feels more alive now, and the wording is clearer. You'll understand exactly what you did.",
    "text": "The courtroom feels more alive, with clearer wording on screen and a round of voice polish."
   },
   {
    "date": "2026-12-20",
    "project": "glass-and-fortune",
+   "front": "The table looks calmer, and the cards have new frames. I sat and looked at it for a bit. Best part of my day.",
    "text": "New card frames and a calmer, cleaner look across the table."
   },
   {
    "date": "2026-12-20",
    "project": "the-relative",
+   "front": "The opening days now play from start to finish, in that order. I'm told the order is the hard bit.",
    "text": "A big building day: the opening days now play start to finish, many on their finished backgrounds, with more character art on the way."
   },
   {
    "date": "2026-12-19",
    "project": "workshop",
+   "front": "New and free: Squint finds the line you copied, pasted and forgot to change. Nobody here has said how they know about that.",
    "text": "A new free tool on the Workshop: Squint, for spotting copy-paste mistakes in code."
   },
   {
    "date": "2026-12-18",
    "project": "by-order-of-the-bench",
+   "front": "The biggest moments in court come with clearer help now. I'd have liked that on my first day.",
    "text": "Clearer guidance through the biggest courtroom moments."
   },
   {
    "date": "2026-12-18",
    "project": "the-relative",
+   "front": "We went over the whole script again. I laughed twice, and I'd already read it. I'm not allowed to say where.",
    "text": "A full round of script polish, and fresh character art coming in."
   },
   {
    "date": "2026-12-17",
    "project": "glass-and-fortune",
+   "front": "New trailer cuts are coming together. That means there are several, and everybody has a favourite.",
    "text": "New trailer cuts are coming together."
   },
   {
    "date": "2026-12-17",
    "project": "by-order-of-the-bench",
+   "front": "Yesterday's update said the pacing was smoother. The boss looked at it again. It's smoother than that.",
    "text": "Smoother pacing going into the big moments."
   },
   {
    "date": "2026-12-17",
    "project": "the-relative",
+   "front": "The whole story is written, start to finish. I've read the ending. The boss wants to know how I got hold of it.",
    "text": "A milestone day: the whole story is now drafted from start to finish, and new character art is coming in."
   },
   {
    "date": "2026-12-17",
    "project": "pocket-wilds",
+   "front": "It says \"a little world planning\". It's a whole world.",
    "text": "A little world planning behind the scenes."
   },
   {
    "date": "2026-12-16",
    "project": "glass-and-fortune",
+   "front": "The cards got a batch of new animations. They move more than I do now.",
    "text": "A batch of new animations and a little polish on how the cards look."
   },
   {
    "date": "2026-12-16",
    "project": "by-order-of-the-bench",
+   "front": "The start of each day in court looks much nicer. There's a sunrise. I've seen a few this month, not by choice. The boss was up too.",
    "text": "A fresh look for the start of each day, smoother pacing into the big moments, and a few small fixes."
   },
   {
    "date": "2026-12-16",
    "project": "the-relative",
+   "front": "We wrote the first act to the end and got well into the second. Then we made the rooms for it to happen in. Most jobs pick one.",
    "text": "A big writing day: the first act drafted to the end and the second well under way, plus a full set of new room and prop art."
   },
   {
    "date": "2026-12-16",
    "project": "graffiti",
+   "front": "It's easier to find signatures in the guestbook now. I found mine. I'd spelled it wrong.",
    "text": "A new version of the guestbook is live, with easier ways to browse and find signatures."
   },
   {
    "date": "2026-12-15",
    "project": "glass-and-fortune",
+   "front": "We polished the cards a little. They were already polished. I've said so in writing.",
    "text": "A little extra polish on how the cards look."
   },
   {
    "date": "2026-12-15",
    "project": "the-relative",
+   "front": "The close-ups look like a comic, the writing got funnier, and the whole game is mapped out. That's what Tuesdays are like here.",
    "text": "Comic-style close-ups, a round of funnier writing, and the whole game mapped out from start to finish."
   },
   {
    "date": "2026-12-14",
    "project": "by-order-of-the-bench",
+   "front": "The game is friendlier to new judges now. It still makes you decide things. We couldn't polish that out.",
    "text": "A friendlier start for new players and a big round of quality-of-life polish."
   },
   {
    "date": "2026-12-14",
    "project": "the-relative",
+   "front": "One scene has all its art now. One. We stood around it for a minute.",
    "text": "A scene's art finished and in the game, plus the first close-up views of items."
   },
   {
    "date": "2026-12-13",
    "project": "by-order-of-the-bench",
+   "front": "A big round of new features. I'd list them, but the boss asked me to keep these short.",
    "text": "A big round of new features and new voice lines across the courtroom."
   },
   {
    "date": "2026-12-13",
    "project": "by-order-of-the-bench",
+   "front": "We now have enough trailers that tidying them counts as news.",
    "text": "Trailers sorted and tidied."
   },
   {
    "date": "2026-12-13",
    "project": "glass-and-fortune",
+   "front": "There's a new gameplay trailer, and the companions got softer, smoother portraits. A flattering week for some.",
    "text": "A new gameplay trailer, plus softer, smoother companion portraits."
   },
   {
    "date": "2026-12-12",
    "project": "by-order-of-the-bench",
+   "front": "Even the small cases have their own art now. My staff photo is still a grey circle. So is the boss's.",
    "text": "New hand-made scenes and fresh art for the smaller cases."
   },
   {
    "date": "2026-12-12",
    "project": "by-order-of-the-bench",
+   "front": "The game got better looking, so the trailers were out of date. We rebuilt the trailers. You can see where this is going.",
    "text": "Trailers rebuilt with the latest look, plus more voice work."
   },
   {
    "date": "2026-12-11",
    "project": "by-order-of-the-bench",
+   "front": "There's a new opening film, and hand-made scenes before the big trials. \"Hand-made\" means I'm not allowed to ask when.",
    "text": "A new opening film and hand-made scenes ahead of the big trials."
   },
   {
    "date": "2026-12-11",
    "project": "by-order-of-the-bench",
+   "front": "The whole game had its colours redone. There are two browns I can now tell apart. I didn't ask to learn that.",
    "text": "A fresh colour pass across the whole game."
   },
   {
    "date": "2026-12-11",
    "project": "speck",
+   "front": "The towns in Speck are busier now. In Speck you're one pixel, so a busy town is a lot to deal with.",
    "text": "Redrawn, busier towns and a big round of polish and fixes."
   },
   {
    "date": "2026-12-11",
    "project": "pocket-wilds",
+   "front": "An early test of a fresh art style. We call it a test so nobody gets attached. The boss is attached.",
    "text": "An early test of a fresh art style."
   },
   {
    "date": "2026-12-10",
    "project": "by-order-of-the-bench",
+   "front": "The trials got bigger, so we mixed in some smaller ones between them. I'm told those are the rest.",
    "text": "Bigger trials across several chapters, and a new mix of smaller cases woven through the days."
   },
   {
    "date": "2026-12-10",
    "project": "by-order-of-the-bench",
+   "front": "New art came in, and then everything had to fit on a smaller screen. I've moved house with less discussion.",
    "text": "Fresh art arriving, plus polish for smaller screens."
   },
   {
    "date": "2026-12-10",
    "project": "under-the-radar",
+   "front": "I'm not allowed to tell you about this one. I asked what I could say. This is it.",
    "text": "Quiet progress behind the scenes."
   },
   {
    "date": "2026-12-09",
    "project": "by-order-of-the-bench",
+   "front": "The whole game explains itself in plain words now. You can also look back over everything you decided. Sleep well.",
    "text": "A big round of plain-words help across the whole game, plus new ways to look back over your past work."
   },
   {
    "date": "2026-12-08",
    "project": "by-order-of-the-bench",
+   "front": "You can make things bigger, have them read to you, and hear them again if you weren't listening. I feel seen.",
    "text": "Easier reading: a bigger, clearer close-up view with read-aloud, plus plain-words help notes and a replay button."
   },
   {
    "date": "2026-12-07",
    "project": "by-order-of-the-bench",
+   "front": "There's a new moment between hearings. It replaces the new moment between hearings from Saturday.",
    "text": "A fresh new moment between hearings, plus bigger, clearer verdict screens."
   },
   {
    "date": "2026-12-06",
    "project": "by-order-of-the-bench",
+   "front": "You can put two pieces of evidence side by side now. I tried it with two notes from the boss. They didn't agree.",
    "text": "Easier evidence reading carried across more of the trials, plus a handy way to compare two pieces side by side."
   },
   {
    "date": "2026-12-06",
    "project": "by-order-of-the-bench",
+   "front": "We read every hearing in the game to make sure each one is clear. I know a lot of law now, and none of it's real.",
    "text": "A careful read-through of every hearing so each one reads clearly, plus a round of voice polish."
   },
   {
    "date": "2026-12-05",
    "project": "by-order-of-the-bench",
+   "front": "There's a new title screen, a rebuilt training and a small new moment between hearings. I was fond of that moment. See Monday.",
    "text": "A new title screen and opening, a rebuilt training, and a small new moment between hearings."
   },
   {
    "date": "2026-12-04",
    "project": "by-order-of-the-bench",
+   "front": "We checked the courtroom on smaller screens, so it all reads at a glance. I've now glanced at it for several hours.",
    "text": "Courtroom layout polish so everything reads at a glance, checked on smaller screens."
   },
   {
    "date": "2026-12-03",
    "project": "by-order-of-the-bench",
+   "front": "The training for new judges has art and a voice now. On my first day I was shown the kettle.",
    "text": "New art and voice for the training, and sharper artwork across the game."
   }
  ]
