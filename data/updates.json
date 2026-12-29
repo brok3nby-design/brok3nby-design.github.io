@@ -2,6 +2,11 @@
  "_note": "Studio Updates (/updates): short public lines, newest first. Written from the brain's public-updates drafts (brok3n-projects skill, 'Public updates'); only Workbench games get daily lines. Each entry: date (YYYY-MM-DD), project (site id), text.",
  "updates": [
   {
+   "date": "2026-12-29",
+   "project": "return-to-sinker",
+   "text": "Meet Return to Sinker, a silly game about parcels, boats and people who should have checked the label. It has its own page now."
+  },
+  {
    "date": "2026-12-28",
    "project": "party-wall",
    "text": "Party Wall's opening is clearer now, and easier to settle into."
