@@ -3,6 +3,11 @@
  "updates": [
   {
    "date": "2026-12-29",
+   "project": "studio",
+   "text": "Flow Programming has its own page now. Follow one idea around a glowing brain, from first thought to finished game."
+  },
+  {
+   "date": "2026-12-29",
    "project": "return-to-sinker",
    "text": "Meet Return to Sinker, a silly game about parcels, boats and people who should have checked the label. It has its own page now."
   },
