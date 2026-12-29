@@ -1422,6 +1422,53 @@
    "shelf": "nowhere",
    "shelf_line": "New to the studio and still in the making. More to show when it's ready.",
    "no_exhibit": true
+  },
+  {
+   "id": "return-to-sinker",
+   "title": "Return to Sinker",
+   "category": "games",
+   "status": "New · In the making",
+   "hook": "Everybody on the lake got the wrong parcel.",
+   "description": "A silly game about parcels, boats and people who should have checked the label.",
+   "accent": "#e0402e",
+   "secret": false,
+   "completed": false,
+   "progress": {
+    "remaining": null,
+    "testing": "No ETA",
+    "release": "No ETA",
+    "hours": "Not yet reported"
+   },
+   "cover": "media/projects/return-to-sinker/return-to-sinker.webp",
+   "logo": null,
+   "gallery": [],
+   "trailer": null,
+   "live_url": null,
+   "old_url": null,
+   "page": {
+    "source": null,
+    "kicker": null,
+    "genres": "Comedy game · Cardboard and bubble wrap",
+    "lead": "A silly game about parcels, boats and people who should have checked the label.",
+    "sections": [
+     {
+      "heading": "About the game",
+      "items": [
+       {
+        "type": "p",
+        "text": "The lake is bubble wrap. The boats are cardboard. The captain has a hat, a moustache and a sash that says Returns, and he is not having a good day."
+       },
+       {
+        "type": "p",
+        "text": "That's all the label says for now. Please do not shake the box."
+       }
+      ]
+     }
+    ]
+   },
+   "shelf": "nowhere",
+   "shelf_line": "New to the studio and still in the making. More to show when it's ready.",
+   "no_exhibit": true
   }
  ]
 }
