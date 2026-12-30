@@ -1,0 +1,139 @@
+{
+ "version": 1,
+ "studio": "Brok3n by Design",
+ "site": "https://brok3nbydesign.com/",
+ "picture_size": [
+  240,
+  360
+ ],
+ "default": {
+  "family": [
+   "speck",
+   "pocket-wilds"
+  ],
+  "other": [
+   "boundary",
+   "by-order-of-the-bench"
+  ]
+ },
+ "games": [
+  {
+   "id": "glass-and-fortune",
+   "name": "Glass & Fortune",
+   "line": "Cheat fate with five glass dice and a masked cat.",
+   "picture": "https://brok3nbydesign.com/media/cards/glass-and-fortune.webp?v=d594f13a",
+   "page": "https://brok3nbydesign.com/games/glass-and-fortune/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": false,
+   "also": [
+    "by-order-of-the-bench",
+    "bid-and-buried"
+   ]
+  },
+  {
+   "id": "by-order-of-the-bench",
+   "name": "By Order of the Bench",
+   "line": "You're the judge. Even a bowl of soup can end up in court.",
+   "picture": "https://brok3nbydesign.com/media/cards/by-order-of-the-bench.webp?v=72edb11d",
+   "page": "https://brok3nbydesign.com/games/by-order-of-the-bench/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": false,
+   "also": [
+    "boundary",
+    "glass-and-fortune"
+   ]
+  },
+  {
+   "id": "the-relative",
+   "name": "The Relative",
+   "line": "An ordinary week that refuses to stay ordinary.",
+   "picture": "https://brok3nbydesign.com/media/cards/the-relative.webp?v=e3182710",
+   "page": "https://brok3nbydesign.com/games/the-relative/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": false,
+   "also": [
+    "boundary",
+    "by-order-of-the-bench"
+   ]
+  },
+  {
+   "id": "boundary",
+   "name": "Boundary",
+   "line": "AI got banned. The work didn't. Free in your browser.",
+   "picture": "https://brok3nbydesign.com/media/cards/boundary.webp?v=f5b06b39",
+   "page": "https://brok3nbydesign.com/games/boundary/",
+   "steam": null,
+   "play": "https://brok3nbydesign.itch.io/boundary",
+   "status": "out",
+   "family": false,
+   "also": [
+    "by-order-of-the-bench",
+    "the-relative"
+   ]
+  },
+  {
+   "id": "bid-and-buried",
+   "name": "Bid & Buried",
+   "line": "Buy a locker blind. Dig through what's inside.",
+   "picture": "https://brok3nbydesign.com/media/cards/bid-and-buried.webp?v=4ccbbeae",
+   "page": "https://brok3nbydesign.com/games/bid-and-buried/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": false,
+   "also": [
+    "glass-and-fortune",
+    "speck"
+   ]
+  },
+  {
+   "id": "speck",
+   "name": "Speck",
+   "line": "Start as almost nothing. Build a place to call home.",
+   "picture": "https://brok3nbydesign.com/media/cards/speck.webp?v=75aa85fc",
+   "page": "https://brok3nbydesign.com/games/speck/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": true,
+   "also": [
+    "pocket-wilds"
+   ]
+  },
+  {
+   "id": "pocket-wilds",
+   "name": "Pocket Wilds",
+   "line": "Explore the wilds. Fight the bosses with dice.",
+   "picture": "https://brok3nbydesign.com/media/cards/pocket-wilds.webp?v=52253922",
+   "page": "https://brok3nbydesign.com/games/pocket-wilds/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": true,
+   "also": [
+    "speck"
+   ]
+  },
+  {
+   "id": "doqi",
+   "name": "DOQI",
+   "line": "A personality quiz from a very questionable department.",
+   "picture": "https://brok3nbydesign.com/media/cards/doqi.webp?v=fbdf4d4e",
+   "page": "https://brok3nbydesign.com/games/doqi/",
+   "steam": null,
+   "play": null,
+   "status": "coming",
+   "family": false,
+   "also": [
+    "boundary",
+    "the-relative"
+   ]
+  }
+ ]
+}
