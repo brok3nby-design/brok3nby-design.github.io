@@ -3,6 +3,36 @@
  "updates": [
   {
    "date": "2026-12-29",
+   "project": "glass-and-fortune",
+   "front": "Some lines on the table glow now. The boss looked at them in the afternoon and said they were just right. They were redone that evening.",
+   "text": "A warmer glow on the table, and a round of new voice lines."
+  },
+  {
+   "date": "2026-12-29",
+   "project": "by-order-of-the-bench",
+   "front": "One character has a new voice. It's a small part. Small parts get the same fuss here as big ones, which explains the hours.",
+   "text": "A round of voice polish."
+  },
+  {
+   "date": "2026-12-29",
+   "project": "return-to-sinker",
+   "front": "Some of the cast of Return to Sinker can talk now. The others still mumble. Before nine in the morning, so do I.",
+   "text": "Lots of building, and some of the cast can talk now."
+  },
+  {
+   "date": "2026-12-29",
+   "project": "studio",
+   "front": "There's a page about how the studio works. An idea travels round a little model of the place, then waits for a yes. The waiting is very realistic.",
+   "text": "There's a new page called How the studio works. Follow an idea around a small model of the studio."
+  },
+  {
+   "date": "2026-12-29",
+   "project": "studio",
+   "front": "I write the top line of these now. What really changed is one click away. There's also a Surprise me button, for anybody who'd rather read about a different day.",
+   "text": "The Studio Updates page has a new voice, and a button that shows you a random older update."
+  },
+  {
+   "date": "2026-12-29",
    "project": "studio",
    "front": "There's a page now where you can follow one idea around a glowing brain. It's based on how we work here, minus the bit where it goes for a snack.",
    "text": "Flow Programming has its own page now. Follow one idea around a glowing brain, from first thought to finished game."
