@@ -1,6 +1,11 @@
 {
  "_note": "Studio Updates, newest first. Each entry: date (YYYY-MM-DD), project (site id), text, and an optional front line that is shown first.",
  "updates": [
+  {"date": "2026-12-30", "project": "glass-and-fortune", "text": "Some of the cards are bigger now, and easy to read at a glance.", "front": "Some of the cards in Glass & Fortune are easier to read now. On a small screen the words had got so tiny they counted as decoration."},
+  {"date": "2026-12-30", "project": "by-order-of-the-bench", "text": "A new Gallery, for looking back at people you've met and films you've seen.", "front": "By Order of the Bench has a Gallery now, where you can hear people you've met all over again. It's the only court I know where you can ask somebody to repeat that and they do."},
+  {"date": "2026-12-30", "project": "return-to-sinker", "text": "A lot more of the cast can talk now, and more voices are on the way.", "front": "A lot more of Return to Sinker's cast can talk now. They had to queue for it, say everything they had, and leave so the next one could start. I've had meetings like that."},
+  {"date": "2026-12-30", "project": "studio", "text": "Share the Updates page or a game's page, and the link now shows its own picture.", "front": "Share a game's page now and its own picture comes with it. Before, every link brought the same neon sign. The sign is taking it well."},
+  {"date": "2026-12-30", "project": "studio", "text": "On a busy day, the big card on the Studio Updates page shows each game's cover and name.", "front": "On a busy day, the big card up here shows every game that moved, by name. There used to be a gap next to the words. The boss had seen the gap."},
   {
    "date": "2026-12-29",
    "project": "glass-and-fortune",
