@@ -1227,7 +1227,7 @@
    "category": "games",
    "status": "Early development",
    "hook": "An ordinary week that refuses to stay ordinary.",
-   "description": "A point-and-click adventure about an ordinary week that refuses to stay ordinary.",
+   "description": "A point-and-click mystery with a dark sense of humor.",
    "accent": "#d4a24c",
    "secret": false,
    "completed": false,
@@ -1247,7 +1247,7 @@
     "source": null,
     "kicker": null,
     "genres": "Point-and-click mystery",
-    "lead": "A point-and-click adventure about an ordinary week that refuses to stay ordinary.",
+    "lead": "A point-and-click mystery with a dark sense of humor.",
     "sections": []
    },
    "shelf": "workbench"
