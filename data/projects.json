@@ -1394,6 +1394,11 @@
     "media/projects/party-wall/gallery/07-the-cat-comes-through.webp"
    ],
    "trailer": null,
+   "tv_trailer": {
+    "type": "video",
+    "file": "party-wall/img/trailer.mp4",
+    "poster": "party-wall/img/trailer.webp"
+   },
    "live_url": "https://brok3nbydesign.com/party-wall/",
    "live_label": "Visit the game's page ↗",
    "old_url": null,
