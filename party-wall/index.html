@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Party Wall: a game about half a house and a sister | Brok3n by Design</title>
+<meta name="description" content="You got half the house. She got the light switch. Party Wall is a point-and-click game where you and your sister only talk by knocking on the wall, in a language you make up. Try the wall on the page.">
+<link rel="canonical" href="https://brok3nbydesign.com/party-wall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brok3n by Design">
+<meta property="og:title" content="Party Wall">
+<meta property="og:description" content="You got half the house. She got the light switch. Knock on the wall and see what she makes of it.">
+<meta property="og:url" content="https://brok3nbydesign.com/party-wall/">
+<meta property="og:image" content="https://brok3nbydesign.com/party-wall/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A man in a red cardigan knocks on a brick wall. On the other side, his sister is drawn in chalk, with horns. A cat sits half on each side.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a10">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="preload" href="fonts/YoungSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<a class="skip" href="#house">Skip to about the game</a>
+<div class="house">
+
+<header class="hero">
+  <div class="stage">
+    <div class="pic" role="img" aria-label="A house cut in half by a brick wall. On the left, a man in a red cardigan knocks on the bricks by a lamp. On the right it's dark, and his sister is drawn in chalk. A cat sits half on each side.">
+      <i class="off"></i><i class="on"></i><i class="herlamp"></i><i class="cross"></i><i class="soft"></i><i class="cat"></i><i class="tap"></i><i class="note"></i>
+    </div>
+    <h1><span class="party">Party</span> <span class="wall">Wall</span></h1>
+    <p class="got mine">You got half the house.</p>
+    <p class="got hers">She got the light switch.</p>
+    <button class="knock" id="wall" type="button" aria-label="Knock on the wall"><span>Knock</span><b></b></button>
+    <button class="switch" id="switch" type="button" aria-label="Your light switch"><b></b></button>
+    <div class="book" id="book" role="group" aria-labelledby="bookname" hidden><p id="bookname">Words so far</p><div id="words"></div><button type="button" id="forget">Start again</button></div>
+  </div>
+  <div class="barwrap"><div class="bar" id="bar">
+    <span class="left"><a class="go" id="play" hidden></a><span class="dots" id="dots" aria-hidden="true"></span></span>
+    <p id="say" aria-live="polite">You've got a switch as well. Try it.</p>
+    <span class="tools"><span id="ask" hidden><button type="button" id="no">No <i class="k" aria-hidden="true">●</i></button><button type="button" id="yes">Yes <i class="k" aria-hidden="true">●●</i></button></span><button type="button" id="mute">Sound: on</button></span>
+  </div></div>
+</header>
+
+<main id="house">
+  <section class="split" role="table" aria-label="Who got what">
+    <div class="pair" role="row"><div class="you" role="columnheader"><h2>You got</h2></div><div class="bricks" aria-hidden="true"></div><div class="her" role="columnheader"><h2>She got</h2></div></div>
+    <div class="pair" role="row"><div class="you" role="cell">your lamp</div><div class="bricks" aria-hidden="true"></div><div class="her" role="cell">the switch for it</div></div>
+    <div class="pair" role="row"><div class="you" role="cell">the cold tap</div><div class="bricks" aria-hidden="true"></div><div class="her" role="cell">the hot one</div></div>
+    <div class="pair" role="row"><div class="you" role="cell">the picture on the telly</div><div class="bricks" aria-hidden="true"></div><div class="her" role="cell">the sound</div></div>
+    <div class="pair" role="row"><div class="you" role="cell">your father's waltz, left hand</div><div class="bricks" aria-hidden="true"></div><div class="her" role="cell">the right hand</div></div>
+    <div class="pair" role="row"><div class="you" role="cell">a cat</div><div class="bricks" aria-hidden="true"></div><div class="her" role="cell">the same cat</div></div>
+  </section>
+
+  <section class="row">
+    <div class="you"><p class="lead">Your father left the house to both of you, and the solicitor took that literally. There's a wall down the middle now.</p></div><div class="bricks" aria-hidden="true"></div>
+    <div class="her"><p class="lead">You haven't spoken to your sister in eleven years, and you're not about to start. So you knock.</p></div>
+  </section>
+
+  <section class="film" aria-labelledby="h-film">
+    <div class="bricks" aria-hidden="true"></div>
+    <h2 id="h-film">Lights out</h2>
+    <video id="film" controls playsinline preload="none" poster="img/lights-out.webp" src="img/lights-out.mp4" width="1280" height="720" aria-describedby="filmsay"></video>
+    <p id="filmsay">Filmed in the game. You turn hers off. She turns yours off. It goes on like this.</p>
+    <p class="pick"><button type="button" data-film="lights-out" aria-pressed="true">Lights out, 20 seconds</button><button type="button" data-film="trailer" aria-pressed="false">The trailer, 1 minute</button></p>
+  </section>
+
+  <section class="row steps" aria-label="How it plays">
+    <div class="you"><p class="big" aria-hidden="true">●●● ●</p><h2>You knock</h2><p>Three knocks or more, any rhythm you like. It doesn't mean anything yet. You have to start somewhere.</p></div><div class="bricks" aria-hidden="true"></div>
+    <div class="her"><p class="big" aria-hidden="true">?</p><h2>She has a guess</h2><p>She listens, then does whatever she thinks you meant. You wanted the lamp. That's the bath running.</p></div>
+  </section>
+  <section class="row steps" aria-label="How she learns">
+    <div class="you"><p class="big" aria-hidden="true">● / ●●</p><h2>One for no, two for yes</h2><p>Say yes and it's a word. She really does learn it, and she'll know it tomorrow, so mind what you agree to.</p></div><div class="bricks" aria-hidden="true"></div>
+    <div class="her"><p class="big" aria-hidden="true">●● ● ●●</p><h2>Then she starts</h2><p>Give it a few nights and she has words of her own. Now it's you stood there, wondering what she wants.</p></div>
+  </section>
+
+  <section class="row">
+    <div class="you shot"><a href="img/04-mr-pruitt-listens.webp"><img style="--z:3;--x:31;--y:53" src="img/04-mr-pruitt-listens.webp" alt="Lights off. Mr Pruitt, in a long black coat, holds a glass to the wall. You stand very still behind him, and your sister stands very still on her side." width="1920" height="1080" loading="lazy"></a></div><div class="bricks" aria-hidden="true"></div>
+    <div class="her"><h2>Mr Pruitt</h2><p>Of Pruitt and Pruitt. He drops in to check that the two of you still aren't speaking, and he brings a glass to hold against the wall.</p><p>When her doorbell goes, you have about ten seconds to get everything you share switched off.</p></div>
+  </section>
+
+  <section class="row shots" aria-label="Pictures from the game">
+    <div class="you shot">
+      <figure><a href="img/03-the-notebook.webp"><img style="--x:45;--y:8" src="img/03-the-notebook.webp" alt="The notebook open over the dark half of the house: a list of knocks, and what each one means." width="1920" height="1080" loading="lazy"></a><figcaption>Every word you agree on goes in the notebook.</figcaption></figure>
+      <figure><a href="img/05-hot-water.webp"><img style="--x:4;--y:10" src="img/05-hot-water.webp" alt="You, upstairs, staring at a steaming bath. Your sister is on the other side of the wall, at her end of it." width="1920" height="1080" loading="lazy"></a><figcaption>A hot bath takes two people.</figcaption></figure>
+    </div><div class="bricks" aria-hidden="true"></div>
+    <div class="her shot">
+      <figure><a href="img/07-the-cat-comes-through.webp"><img style="--z:2.5;--x:27;--y:46" src="img/07-the-cat-comes-through.webp" alt="A ginger cat walks along the top of your half of the piano." width="1920" height="1080" loading="lazy"></a><figcaption>The cat uses both halves. Nobody's asked him to pick.</figcaption></figure>
+      <figure><a href="img/08-blackout.webp"><img style="--x:10;--y:28" src="img/08-blackout.webp" alt="A power cut in a storm. Both halves of the house are dark, and she's knocking." width="1920" height="1080" loading="lazy"></a><figcaption>A power cut. Neither of you did it, for once.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row end">
+    <div class="you"><h2>What it is</h2>
+      <p>A point-and-click story game for one person, about losing a parent, and who's got the hot water.</p>
+      <dl><dt>How long</dt><dd>Thirteen nights, then as many evenings as you like</dd><dt>Play on</dt><dd>PC, with a mouse, keyboard, touch or controller</dd><dt>Words</dt><dd>English, to read. No voices</dd><dt>Ears</dt><dd>Headphones, if you have them. You're on the left, she's on the right</dd></dl>
+    </div><div class="bricks" aria-hidden="true"></div>
+    <div class="her"><h2 id="outhead">Not out yet</h2><p id="outsay">There's no date. This page will have the link when there is.</p><p><a class="go" id="out" href="https://brok3nbydesign.com/follow/">Hear when it's out</a></p></div>
+  </section>
+</main>
+
+<footer class="row">
+  <div class="you"><p>The wall goes all the way down the page.</p></div><div class="bricks" aria-hidden="true"></div>
+  <div class="her"><p>She can hear you from here as well.</p><p class="by"><a href="https://brok3nbydesign.com/">Brok3n by Design</a> © 2026</p></div>
+</footer>
+</div>
+<script src="page.js"></script>
+</body>
+</html>
