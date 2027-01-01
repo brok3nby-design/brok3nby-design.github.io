@@ -20,7 +20,7 @@ A tactile roguelike built around five glass dice, risky combinations, and a mask
 https://brok3nbydesign.com/glass-and-fortune.html
 
 Bid & Buried — In development · teaser live
-Peek inside a locker, buy it, dig front to back, and choose what earns space in your van.
+Buy a locker you've barely seen, then find out what you paid for.
 https://brok3nbydesign.com/bid-and-buried.html
 
 Speck — Private development · teaser live
@@ -32,7 +32,7 @@ Genuinely good, vocal-free smooth jazz you can leave on all day, hosted by Vera 
 https://brok3nbydesign.com/wrfm.html
 
 Pocket Wilds — Private development
-A retro fantasy adventure where free-roaming exploration gives way to tactical dice battles when a boss seals the door.
+A retro fantasy adventure. Wander freely, and face the dice when it counts.
 https://brok3nbydesign.com/pocket-wilds.html
 
 DOQI — Prototype · on hold · teaser live
