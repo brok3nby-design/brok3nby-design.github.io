@@ -1,7 +1,7 @@
 {
  "_note": "Studio Updates, newest first. Each entry: date (YYYY-MM-DD), project (site id), text, and an optional front line that is shown first.",
  "updates": [
-  {"date": "2026-12-31", "project": "glass-and-fortune", "text": "Not sure which hand beats which? A button at the table shows them all in order, with yours lit up.", "front": "Glass & Fortune can tell you which hand beats which now. There's a button at the table, with your own hand lit up. The boss said the rules were clear, then asked what beats what."},
+  {"date": "2026-12-31", "project": "glass-and-fortune", "text": "The rules are easier to check at the table now.", "front": "Glass & Fortune explains its own rules better now. The boss said they were clear already, then asked me about one."},
   {"date": "2026-12-31", "project": "studio", "text": "The About room has posters of what's out now: Boundary, the Graffiti wall, the Neighbor films and Squint.", "front": "The About room has posters now: Boundary, the Graffiti wall, the Neighbor films and Squint. They're crooked on purpose. They went up straight first, and the boss had a word."},
   {"date": "2026-12-31", "project": "studio", "text": "On the Studio Updates page, you pick a game by its round picture now.", "front": "Pick a game up here by its round picture now. There used to be thirteen boxes, all dressed like the one button that mattered. It was like a staff meeting."},
   {"date": "2026-12-31", "project": "studio", "text": "The Press page fits on a phone now.", "front": "The Press page fits on a phone now. Before, the logo said BROK3N BY and ran off the edge of the screen. It was hard to argue with."},
@@ -392,8 +392,8 @@
   {
    "date": "2026-12-06",
    "project": "by-order-of-the-bench",
-   "front": "You can put two pieces of evidence side by side now. I tried it with two notes from the boss. They didn't agree.",
-   "text": "Easier evidence reading carried across more of the trials, plus a handy way to compare two pieces side by side."
+   "front": "The evidence is easier to read now. I tried it on two notes from the boss. They didn't agree.",
+   "text": "Easier evidence reading across more of the trials."
   },
   {
    "date": "2026-12-06",

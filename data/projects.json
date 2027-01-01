@@ -61,7 +61,7 @@
       "items": [
        {
         "type": "p",
-        "text": "A roguelike dice game in a candlelit parlour. Roll five glass dice, change what they say, and talk your way through twelve Readings with Morrow, a masked cat who has seen every trick."
+        "text": "A roguelike dice game in a candlelit parlour. Roll five glass dice, change what they say, and try your luck against Morrow, a masked cat who has seen every trick."
        }
       ]
      },
@@ -70,7 +70,7 @@
       "items": [
        {
         "type": "p",
-        "text": "Every die has a number and a colour, and both count. Spend Favour to turn a number, tint a colour or recast a die. Then cast your hand and let your Charms and Curios pile on. Reach the target before your casts run out, and the next Reading opens."
+        "text": "Roll five glass dice, bend the result, and build the best hand you can. How far you can push it is between you and Morrow."
        }
       ]
      }
@@ -85,7 +85,7 @@
    "category": "development",
    "status": "Waiting its turn",
    "hook": "Buy blind. Dig deep. Get rich.",
-   "description": "Peek inside a locker, buy it, dig front to back, and choose what earns space in your van.",
+   "description": "Buy a locker you've barely seen, then find out what you paid for.",
    "accent": "#f4bc70",
    "secret": false,
    "completed": false,
@@ -694,7 +694,7 @@
    "category": "development",
    "status": "Waiting its turn",
    "hook": "Explore the wilds. Face the dice.",
-   "description": "A retro fantasy adventure where free-roaming exploration gives way to tactical dice battles when a boss seals the door.",
+   "description": "A retro fantasy adventure. Wander freely, and face the dice when it counts.",
    "accent": "#ffd166",
    "secret": false,
    "completed": false,
