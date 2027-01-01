@@ -76,7 +76,8 @@
      }
     ]
    },
-   "shelf": "workbench"
+   "shelf": "workbench",
+   "no_exhibit": true
   },
   {
    "id": "bid-and-buried",
