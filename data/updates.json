@@ -1,6 +1,9 @@
 {
  "_note": "Studio Updates, newest first. Each entry: date (YYYY-MM-DD), project (site id), text, and an optional front line that is shown first.",
  "updates": [
+  {"date": "2027-01-02", "project": "return-to-sinker", "text": "Bigger screens, with bigger text and pictures.", "front": "Return to Sinker has bigger screens now, with bigger text and bigger pictures. I no longer have to lean in. I've kept leaning, out of habit."},
+  {"date": "2027-01-02", "project": "return-to-sinker", "text": "The music stays on each tune for longer.", "front": "The tunes in Return to Sinker stay on for longer now, so the boss can decide which ones to keep. I had already decided. Nobody asked."},
+  {"date": "2027-01-02", "project": "return-to-sinker", "text": "The main menu has the right year on it.", "front": "The main menu in Return to Sinker says 2027 now. It took us two days to notice the year. I'd like to say that's unusual."},
   {"date": "2027-01-01", "project": "new-game", "text": "A new game is in the works.", "front": "There's a new game in the works. I can't tell you what it's called or what it is. I asked if I could say it's good. The boss said to say it's in the works."},
   {"date": "2027-01-01", "project": "return-to-sinker", "text": "There's more music in the game.", "front": "Return to Sinker has more music now. The boss is still deciding which tunes stay, so I've heard all of them. In order. Then again, to be fair to the first one."},
   {"date": "2027-01-01", "project": "return-to-sinker", "text": "A proper pause screen, and separate volume settings for music, voices and effects.", "front": "Return to Sinker has a proper pause screen now, and you can turn down the music, the voices and the effects one at a time. I asked about having that at my desk."},
