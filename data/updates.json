@@ -1,6 +1,10 @@
 {
  "_note": "Studio Updates, newest first. Each entry: date (YYYY-MM-DD), project (site id), text, and an optional front line that is shown first.",
  "updates": [
+  {"date": "2027-01-01", "project": "new-game", "text": "A new game is in the works.", "front": "There's a new game in the works. I can't tell you what it's called or what it is. I asked if I could say it's good. The boss said to say it's in the works."},
+  {"date": "2027-01-01", "project": "return-to-sinker", "text": "There's more music in the game.", "front": "Return to Sinker has more music now. The boss is still deciding which tunes stay, so I've heard all of them. In order. Then again, to be fair to the first one."},
+  {"date": "2027-01-01", "project": "return-to-sinker", "text": "A proper pause screen, and separate volume settings for music, voices and effects.", "front": "Return to Sinker has a proper pause screen now, and you can turn down the music, the voices and the effects one at a time. I asked about having that at my desk."},
+  {"date": "2027-01-01", "project": "studio", "text": "The Glass & Fortune and Party Wall trailers play on the little TV on the Games page now, full screen if you like.", "front": "Trailers play on the little TV on the Games page now, full screen too. The boss also noticed the console was standing too close to the TV. It has been moved back."},
   {"date": "2027-01-01", "project": "return-to-sinker", "text": "A lot more recorded sounds are in the game.", "front": "Return to Sinker has a lot more sounds in it now. More of them went in after midnight on New Year's. Other people had fireworks."},
   {"date": "2027-01-01", "project": "studio", "text": "The updates are easier to read: bigger, brighter words.", "front": "These updates are easier to read now. The boss said they were hard to get through. It was about the lettering. I did ask."},
   {"date": "2026-12-31", "project": "party-wall", "text": "The game has its own page on the site now, with a wall you can knock on.", "front": "Party Wall has a page of its own now, with a wall you can knock on. I asked the boss for one at my desk. I was told to use the door."},
